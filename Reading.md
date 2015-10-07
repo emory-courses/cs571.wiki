@@ -44,3 +44,7 @@ Mikolov et. al., NIPS, 2013.
 * [Design Challenges and Misconceptions in Named Entity Recognition](https://aclweb.org/anthology/W/W09/W09-1119.pdf), Ratinov and Roth, CoNLL, 2009.
 * [Word Representations: A Simple and General Method for Semi-Supervised Learning](http://www.aclweb.org/anthology/P10-1040.pdf), Turian et. al., ACL, 2010.
 * [A survey of named entity recognition and classification](http://brown.cl.uni-heidelberg.de/~sourjiko/NER_Literatur/survey.pdf), Nadeau and Sekine, LI, 2007.
+
+## Clustering
+
+* [Class-based n-gram Models of Natural Language](http://aclweb.org/anthology/J/J92/J92-4003.pdf), Brown et al., CL, 1992.
