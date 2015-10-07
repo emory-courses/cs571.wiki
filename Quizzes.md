@@ -48,3 +48,14 @@ mvn compile
 * Explain how the negative sampling works for bag-of-words and skip-grams in terms of our codes in:
  * [Word2Vec](../blob/master/src/main/java/edu/emory/mathcs/nlp/vsm/Word2Vec.java).
  * [NegativeSampling](../blob/master/src/main/java/edu/emory/mathcs/nlp/vsm/optimizer/NegativeSampling.java).
+
+## Quiz 5
+
+* Write a method that takes two arrays of [NERNode](../blob/master/src/main/java/edu/emory/mathcs/nlp/component/ner/NERNode.java) and returns the F1-score of the named entities with exact match.  Create a wiki called `Named Entity Recognition` and put your method in the page as follows.
+
+```java
+public void getF1(NERNode[] gold, NERNode[] sys)
+{
+    return 0; // TODO:
+}
+```
