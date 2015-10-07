@@ -12,7 +12,7 @@
 |09/28| [Word embeddings](http://mathcs.emory.edu/~choi/courses/cs571/slides/distributional_semantics.pdf) |  | [quiz 4](Quizzes#quiz-4) |
 |09/30| [Word embeddings](http://mathcs.emory.edu/~choi/courses/cs571/slides/distributional_semantics.pdf) |  |  |
 |10/05| [Word embeddings](http://mathcs.emory.edu/~choi/courses/cs571/slides/distributional_semantics.pdf) |  |  |
-|10/07| [Named entity recognition]() |  | hw 2, quiz 5 |
+|10/07| [Named entity recognition]() |  | hw 2, [quiz 5](Quizzes#quiz-5) |
 |10/12| Fall break       |  |  |
 |10/14| [Word clustering]() |  |  |
 |10/19| [Project proposal](Project-Proposal) |  |  |
