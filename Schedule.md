@@ -15,8 +15,8 @@
 |10/07| [Named entity recognition]() |  | hw 2, quiz 5 |
 |10/12| Fall break       |  |  |
 |10/14| [Word clustering]() |  |  |
-|10/19| **Proposal presentations** |  |  |
-|10/21| **Proposal presentations** |  |  |
+|10/19| [Project proposal](Project-Proposal) |  |  |
+|10/21| [Project proposal](Project-Proposal) |  |  |
 |10/26| [Sentiment analysis]() |  |  |
 |10/28| [Sentiment analysis]() |  | hw 3 |
 |11/02| [Coreference resolution]() |  |  |
