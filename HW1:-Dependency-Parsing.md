@@ -6,4 +6,4 @@ Just set variable feature_template=1 in [DEPTrain](https://github.com/happywxh1/
 Mainly adagrad and mini-batch learning algorithm are tested. Just link different configuration file to use different algorithms, "config_train_dep.xml" for adagrad and "config_train_dep2.xml" for mini-batch.  
 
 **3. Beam search**   
-
+We try to use beam search to further improve the accuracy. However, we can not make it work. The code of failed parser, which extend NLPComponent, is given in the report.
