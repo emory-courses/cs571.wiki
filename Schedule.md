@@ -21,7 +21,7 @@
 |10/28| [Sentiment analysis]() |  |  |
 |11/02| [Coreference resolution]() |  |  |
 |11/04| [Coreference resolution]() |  | quiz 6 |
-|11/09| [Abstract meaning representation]() | hw 3 |  |
+|11/09| [Abstract meaning representation]() |  | hw 3 |
 |11/11| [AMR parsing]() |  | quiz 7 |
 |11/16| [AMR parsing]() |  |  |
 |11/18| [Semantic parsing]() |  | quiz 8 |
