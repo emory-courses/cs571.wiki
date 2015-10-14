@@ -12,16 +12,16 @@
 |09/28| [Word embeddings](http://mathcs.emory.edu/~choi/courses/cs571/slides/distributional_semantics.pdf) |  | [quiz 4](Quizzes#quiz-4) |
 |09/30| [Word embeddings](http://mathcs.emory.edu/~choi/courses/cs571/slides/distributional_semantics.pdf) |  |  |
 |10/05| [Word embeddings](http://mathcs.emory.edu/~choi/courses/cs571/slides/distributional_semantics.pdf) |  |  |
-|10/07| [Named entity recognition]() |  | hw 2, [quiz 5](Quizzes#quiz-5) |
+|10/07| [Named entity recognition]() |  | [quiz 5](Quizzes#quiz-5) |
 |10/12| Fall break       |  |  |
 |10/14| [Word clustering]() |  |  |
 |10/19| [Project proposal](Project-Proposal) |  |  |
 |10/21| [Project proposal](Project-Proposal) |  |  |
-|10/26| [Sentiment analysis]() |  |  |
-|10/28| [Sentiment analysis]() |  | hw 3 |
+|10/26| [Sentiment analysis]() |  | hw 2 |
+|10/28| [Sentiment analysis]() |  |  |
 |11/02| [Coreference resolution]() |  |  |
 |11/04| [Coreference resolution]() |  | quiz 6 |
-|11/09| [Abstract meaning representation]() |  |  |
+|11/09| [Abstract meaning representation]() | hw 3 |  |
 |11/11| [AMR parsing]() |  | quiz 7 |
 |11/16| [AMR parsing]() |  |  |
 |11/18| [Semantic parsing]() |  | quiz 8 |
