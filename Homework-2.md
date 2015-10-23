@@ -12,7 +12,7 @@ Your task is to implement a named entity recognizer. You are allowed to work in 
 * Write a report (4-8) pages in the [ACL format](http://acl2015.org/call_for_papers.html). Your report must include abstract, introduction, related work, approach, experiments, and conclusion.
 * Commit all your work to your Github repository.
 
-## Data format
+## Data Format
 
 ```
 Only      only      RB   _  O
@@ -33,3 +33,15 @@ Each column represents:
 * `2`: POS tag (predicted).
 * `3`: extra features (blank).
 * `4`: named entity recognition (gold).
+
+## Optimizer
+
+| Element | Value |
+| ------- | ----- |
+| algorithm | `perceptron`, `softmax`, `adagrad`, `agagrad-mini-batch`, `agadelta-mini-batch`, `agagrad-regression` |
+| l1_regularization | L1 regularization, lower-bound (for `adagrad*`) |
+| learning_rate     | Learning rate |
+| max_epochs        | Maximum number of epochs |
+| batch_size        | Number of sentences used in mini-batch |
+| roll_in           | Gold label probability, upper-bound |
+| bias              | Bias value |
