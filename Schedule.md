@@ -17,7 +17,7 @@
 |10/14| [Word clustering]() |  |  |
 |10/19| [Project proposal](Project-Proposal) |  |  |
 |10/21| [Project proposal](Project-Proposal) |  |  |
-|10/26| [Sentiment analysis]() |  | hw 2 |
+|10/26| [Sentiment analysis]() |  | [hw 2](Homework-2) |
 |10/28| [Sentiment analysis]() |  |  |
 |11/02| [Coreference resolution]() |  |  |
 |11/04| [Coreference resolution]() |  | quiz 6 |
