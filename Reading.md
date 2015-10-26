@@ -48,3 +48,7 @@ Mikolov et. al., NIPS, 2013.
 ## Clustering
 
 * [Class-based n-gram Models of Natural Language](http://aclweb.org/anthology/J/J92/J92-4003.pdf), Brown et al., CL, 1992.
+
+## Semantic Role Labeling
+
+“On the Semantic Content of the Notion of ‘Thematic Role”.
