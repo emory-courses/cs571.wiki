@@ -51,4 +51,7 @@ Mikolov et. al., NIPS, 2013.
 
 ## Semantic Role Labeling
 
-“On the Semantic Content of the Notion of ‘Thematic Role”.
+* [English Verb Classes and Alternations: A Preliminary Investigation](http://www.aclweb.org/anthology/J94-3013), Levin, 1993.
+* [The Proposition Bank: An Annotated Corpus of Semantic Roles. Computational Linguistics](http://www.aclweb.org/anthology/J05-1004), Palmer et al., CL, 2005.
+* [Towards Robust Semantic Role Labeling](https://aclweb.org/anthology/J/J08/J08-2006.pdf), Pradhan et al., CL, 2008.
+* [Dependency-based Semantic Role Labeling of PropBank](http://www.aclweb.org/anthology/D08-1008), Johansson and Nugues, EMNLP, 2008.
