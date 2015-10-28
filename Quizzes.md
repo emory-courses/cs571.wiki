@@ -65,7 +65,7 @@ public double getF1(NERNode[] gold, NERNode[] sys)
 * Write a method that returns the argument candidates of the predicate using the higher-order pruning.  Create a wiki page called `Semantic Role Labeling` and post your answer.
 
 ```java
-public List<NLPNode> getArgumentCandidateList(NLPNode[] nodes, NLPNode predicate)
+public List<NLPNode> getArgumentCandidateList(NLPNode[] nodes, int predicateID)
 {
 	// TODO: return argument candidates using the higher-order pruning.
 	return null;
