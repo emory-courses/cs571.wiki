@@ -1,10 +1,12 @@
-## Stochastic Gradient Descent
+## Gradient Descent
 
-* [Discriminative Training Methods for Hidden Markov Models: Theory and Experiments with Perceptron Algorithms](http://www.aclweb.org/anthology/W02-1001), Michael Collins, EMNLP, 2002.
-* [Solving Large Scale Linear Prediction Problems Using Stochastic Gradient Descent Algorithms](http://www.machinelearning.org/proceedings/icml2004/papers/12.ps), Tong Zhang, ICML, 2004.
-* [Large-Scale Machine Learning with Stochastic Gradient Descent](http://leon.bottou.org/publications/pdf/compstat-2010.pdf), Léon Bottou, COMPSTAT, 2010.
-* [Adaptive Subgradient Methods for Online Learning and Stochastic Optimization](http://www.jmlr.org/papers/volume12/duchi11a/duchi11a.pdf), John Duchi et. al., JMLR, 2012.
-* [ADADELTA: An Adaptive Learning Rate Method](http://arxiv.org/pdf/1212.5701.pdf), Matthew D. Zeiler, arXiv:1212.5701, 2012.
+* [Discriminative Training Methods for Hidden Markov Models: Theory and Experiments with Perceptron Algorithms](http://www.aclweb.org/anthology/W02-1001), Collins, EMNLP, 2002.
+* [Solving Large Scale Linear Prediction Problems Using Stochastic Gradient Descent Algorithms](http://www.machinelearning.org/proceedings/icml2004/papers/12.ps), Zhang, ICML, 2004.
+* [Stochastic Gradient Descent Training for L1-regularized Log-linear Models with Cumulative Penalty](http://www.aclweb.org/anthology/P09-1054), Tsuruoka et. al., ACL, 2009.
+* [Dual Averaging Methods for Regularized Stochastic Learning and Online Optimization](http://www.jmlr.org/papers/volume11/xiao10a/xiao10a.pdf), Xiao, JMLR, 2010.
+* [Adaptive Subgradient Methods for Online Learning and Stochastic Optimization](http://www.jmlr.org/papers/volume12/duchi11a/duchi11a.pdf), Duchi et. al., JMLR, 2012.
+* [ADADELTA: An Adaptive Learning Rate Method](http://arxiv.org/pdf/1212.5701.pdf), Zeiler, arXiv:1212.5701, 2012.
+
 
 ## Part-of-Speech Tagging
 
@@ -55,3 +57,6 @@ Mikolov et. al., NIPS, 2013.
 * [The Proposition Bank: An Annotated Corpus of Semantic Roles. Computational Linguistics](http://www.aclweb.org/anthology/J05-1004), Palmer et al., CL, 2005.
 * [Towards Robust Semantic Role Labeling](https://aclweb.org/anthology/J/J08/J08-2006.pdf), Pradhan et al., CL, 2008.
 * [Dependency-based Semantic Role Labeling of PropBank](http://www.aclweb.org/anthology/D08-1008), Johansson and Nugues, EMNLP, 2008.
+* [FrameNet II: Extended Theory and Practice](https://framenet2.icsi.berkeley.edu/docs/r1.5/book.pdf), Ruppenhofer, 2010.
+* [A Frames Approach To Semantic Analysis](http://lingo.stanford.edu/sag/papers/Fillmore-Baker-2011.pdf), Fillmore and Baker, 2010.
+* [Transition-based Semantic Role Labeling Using Predicate Argument Clustering](http://aclweb.org/anthology/W11-0906), Choi and Palmer, RELMS, 2011.
