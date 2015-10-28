@@ -54,8 +54,20 @@ mvn compile
 * Write a method that takes two arrays of [NERNode](../blob/master/src/main/java/edu/emory/mathcs/nlp/component/ner/NERNode.java) and returns the F1-score of the named entities with exact match.  Create a wiki called `Named Entity Recognition` and put your method in the page as follows.
 
 ```java
-public void getF1(NERNode[] gold, NERNode[] sys)
+public double getF1(NERNode[] gold, NERNode[] sys)
 {
     return 0; // TODO:
+}
+```
+
+## Quiz 6
+
+* Write a method that returns the argument candidates of the predicate using the higher-order pruning.  Create a wiki page called `Semantic Role Labeling` and post your answer.
+
+```java
+public List<NLPNode> getArgumentCandidateList(NLPNode[] nodes, NLPNode predicate)
+{
+	// TODO: return argument candidates using the higher-order pruning.
+	return null;
 }
 ```
