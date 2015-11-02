@@ -17,8 +17,8 @@
 |10/14| [Word clustering]() |  |  |
 |10/19| [Project proposal](Project-Proposal) |  |  |
 |10/21| [Project proposal](Project-Proposal) |  |  |
-|10/26| [Semantic role labeling]() |  | [hw 2](Homework-2) |
-|10/28| [Semantic role labeling]() |  | [quiz 6](Quizzes#quiz-6) |
+|10/26| [Semantic role labeling](http://mathcs.emory.edu/~choi/courses/cs571/slides/semantic_role_labeling.pdf) |  | [hw 2](Homework-2) |
+|10/28| [Semantic role labeling](http://mathcs.emory.edu/~choi/courses/cs571/slides/semantic_role_labeling.pdf) |  | [quiz 6](Quizzes#quiz-6) |
 |11/02| [Sentiment analysis]() |  |  |
 |11/04| [Sentiment analysis]() |  |  |
 |11/09| [Coreference resolution]() |  | hw 3 |
