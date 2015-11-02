@@ -68,3 +68,13 @@ Mikolov et. al., NIPS, 2013.
 ](http://www.aclweb.org/anthology/P05-1015), Pang and Lee, ACL, 2005.
 * [From Tweets to Polls: Linking Text Sentiment to Public Opinion Time Series](https://www.aaai.org/ocs/index.php/ICWSM/ICWSM10/paper/viewFile/1536/1842), O'Connor, AAAI, 2010.
 * [Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](http://www.aclweb.org/anthology/D13-1170), Socher et. al., ACL, 2013.
+* Resources
+ * [Affective Norms for English Words (ANEW)](http://www.uvm.edu/~pdodds/teaching/courses/2009-08UVM-300/docs/others/everything/bradley1999a.pdf).
+ * [SenticNet](http://sentic.net).
+ * [SentiWordNet](http://sentiwordnet.isti.cnr.it).
+ * [The General Inquirer](http://www.wjh.harvard.edu/~inquirer/).
+ * [MPQA Subjectivity Lexicon](http://mpqa.cs.pitt.edu/lexicons).
+ * [Opinion Mining, Sentiment Analysis and Opinion Spam Detection](https://www.cs.uic.edu/~liub/FBS/sentiment-analysis.html).
+* Tasks
+ * [SemEval'14](http://alt.qcri.org/semeval2014/task4/): Aspect Based Sentiment Analysis.
+ * [SemEval'15](http://alt.qcri.org/semeval2015/task10/): Sentiment Analysis in Twitter.
