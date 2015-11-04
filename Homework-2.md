@@ -45,3 +45,22 @@ Each column represents:
 | batch_size        | Number of sentences used in mini-batch |
 | roll_in           | Gold label probability, upper-bound |
 | bias              | Bias value |
+
+## Dictionary
+
+* [DBPedia entries with named entities](http://www.mathcs.emory.edu/~choi/courses/cs571/dat/prefixtree_dbpedia_undigitalized.txt.gz).
+
+| Index | Type | DBPedia | 
+| ------: | ----- | ----- |
+0 | PERSON | Person, PersonFunction, Mayor, Name |
+1 | NORP | GeopoliticalOrganisation, Legislature, Parliament, PoliticalParty, ReligiousOrganisation, EthnicGroup |
+2 | FACILITY | ArchitecturalStructure, Cemetery, ConcentrationCamp, Garden, HistoricPlace, Mine, Monument, SkiResort, SportFacility, Park, Street |
+3 | ORGANIZATION | GovernmentAgency, Broadcaster, Company, EducationalInstitution, EmployersOrganisation, NonProfitOrganisation, SambaSchool, SportsLeague, SportsTeam, Website |
+4 | GPE | Country, Settlement, State |
+5 | LOCATION | Region, NaturalRegion, HistoricalRegion, Street, Territory, ProtectedArea, SkiArea, Island, NaturalPlace, Continent |
+6 | PRODUCT | Aircraft, Automobile, Locomotive, MilitaryVehicle, Motorcycle, Rocket, Ship, SpaceShuttle, Spacecraft, Train, Device, Drug, Food |
+7 | EVENT | NaturalEvent, Competition, SocietalEvent |
+8 | WORK_OF_ART | Artwork, Cartoon, CollectionOfValuables, Document, Film, Musical, MusicalWork, WrittenWork, TelevisionShow |
+9 | LANGUAGE | Language |
+10 | DATE | TimePeriod |
+11 | MONEY | Currency |
