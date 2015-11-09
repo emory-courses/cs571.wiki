@@ -19,8 +19,8 @@
 |10/21| [Project proposal](Project-Proposal) |  |  |
 |10/26| [Semantic role labeling](http://mathcs.emory.edu/~choi/courses/cs571/slides/semantic_role_labeling.pdf) |  | [hw 2](Homework-2) |
 |10/28| [Semantic role labeling](http://mathcs.emory.edu/~choi/courses/cs571/slides/semantic_role_labeling.pdf) |  | [quiz 6](Quizzes#quiz-6) |
-|11/02| [Sentiment analysis]() |  |  |
-|11/04| [Sentiment analysis]() |  |  |
+|11/02| [Sentiment analysis](http://mathcs.emory.edu/~choi/courses/cs571/slides/sentiment_analysis.pdf) |  |  |
+|11/04| [Sentiment analysis](http://mathcs.emory.edu/~choi/courses/cs571/slides/sentiment_analysis.pdf) |  |  |
 |11/09| [Coreference resolution]() |  | hw 3 |
 |11/11| [Coreference resolution]() |  | quiz 7 |
 |11/16| [Abstract meaning representation]() |  |  |
