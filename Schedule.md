@@ -22,9 +22,9 @@
 |11/02| [Sentiment analysis]() |  |  |
 |11/04| [Sentiment analysis]() |  |  |
 |11/09| [Coreference resolution]() |  | hw 3 |
-|11/11| [Coreference resolution]() |  | quiz 8 |
+|11/11| [Coreference resolution]() |  | quiz 7 |
 |11/16| [Abstract meaning representation]() |  |  |
-|11/18| [Abstract meaning representation]() |  | quiz 9 |
+|11/18| [Abstract meaning representation]() |  | quiz 8 |
 |11/23| [Semantic parsing]() |  |  |
 |11/25| Thanksgiving recess |  |  |
 |11/30| [Deep learning in NLP]() |  |  |
