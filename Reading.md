@@ -7,7 +7,6 @@
 * [Adaptive Subgradient Methods for Online Learning and Stochastic Optimization](http://www.jmlr.org/papers/volume12/duchi11a/duchi11a.pdf), Duchi et. al., JMLR, 2012.
 * [ADADELTA: An Adaptive Learning Rate Method](http://arxiv.org/pdf/1212.5701.pdf), Zeiler, arXiv:1212.5701, 2012.
 
-
 ## Part-of-Speech Tagging
 
 * [SVMTool: A general POS tagger generator based on Support Vector Machines](http://www.cs.upc.edu/~nlp/SVMTool/lrec2004-gm.pdf), Gimenez and Marquez, LREC, 2004.
@@ -78,3 +77,11 @@ Mikolov et. al., NIPS, 2013.
 * Tasks
  * [SemEval'14](http://alt.qcri.org/semeval2014/task4/): Aspect Based Sentiment Analysis.
  * [SemEval'15](http://alt.qcri.org/semeval2015/task10/): Sentiment Analysis in Twitter.
+
+## Coreference Resolution
+
+* [Resolving Pronoun References](http://www.utdallas.edu/~sanda/courses/Discourse/Papers/Hobbs_resolving_pronouns.pdf), Hobbs, Lingua, 1978.  
+* [An Algorithm for Pronominal Anaphora Resolution](http://www.aclweb.org/anthology/J94-4002), Lappin and Lesse, CL, 1994.
+* [Understanding the Value of Features for Coreference Resolution](http://www.aclweb.org/anthology/D08-1031), Bengtson and Roth, EMNLP, 2008.
+* [Deterministic Coreference Resolution Based on Entity-Centric, Precision-Ranked Rules](http://www.mitpressjournals.org/doi/pdf/10.1162/COLI_a_00152), Lee et. al., CL, 2013.
+* [A Constrained Latent Variable Model for Coreference Resolution](http://aclweb.org/anthology/D/D13/D13-1057.pdf), Chang et. al., EMNLP. 2013.
