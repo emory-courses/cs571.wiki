@@ -71,3 +71,7 @@ public List<NLPNode> getArgumentCandidateList(NLPNode[] nodes, int predicateID)
 	return null;
 }
 ```
+
+## Quiz 7
+
+* Create two lists of English common nouns, one consisting of implications of male (e.g., boy) and the other consisting of implications of female (e.g., girl).  Create a wiki page called `Gazetteers` and post your answers with a brief explanation of how you created the lists (make sure to indicate the source of your resource).
