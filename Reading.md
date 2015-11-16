@@ -75,8 +75,8 @@ Mikolov et. al., NIPS, 2013.
  * [MPQA Subjectivity Lexicon](http://mpqa.cs.pitt.edu/lexicons).
  * [Opinion Mining, Sentiment Analysis and Opinion Spam Detection](https://www.cs.uic.edu/~liub/FBS/sentiment-analysis.html).
 * Tasks
- * [SemEval'14](http://alt.qcri.org/semeval2014/task4/): Aspect Based Sentiment Analysis.
- * [SemEval'15](http://alt.qcri.org/semeval2015/task10/): Sentiment Analysis in Twitter.
+ * [SemEval'14: Aspect Based Sentiment Analysis](http://alt.qcri.org/semeval2014/task4/).
+ * [SemEval'15: Sentiment Analysis in Twitter](http://alt.qcri.org/semeval2015/task10/).
 
 ## Coreference Resolution
 
@@ -91,3 +91,9 @@ Mikolov et. al., NIPS, 2013.
 
 * [Generation that Exploits Corpus-based Statistical Knowledge](http://www.aclweb.org/anthology/P/P98/P98-1116.pdf), Langkilde and Knight, ACL, 1998.
 * [Abstract Meaning Representation for Sembanking](https://www.aclweb.org/anthology/W/W13/W13-2322), Banarescu et. al., LAW-IR, 2013.
+ * [A Discriminative Graph-Based Parser for the Abstract Meaning Representation](http://www.aclweb.org/anthology/P/P14/P14-1134.pdf), Flanigan et. al., ACL, 2014.
+ * [A Transition-based Algorithm for AMR Parsing](http://www.aclweb.org/anthology/N/N15/N15-1040.pdf), Wang et. al., NAACL, 2015.
+* Resources
+ * [AMR guidelines](https://github.com/amrisi/amr-guidelines/blob/master/amr.md#named-entities).
+* Tasks
+ * [SemEval'16: Meaning Representation Parsing](http://alt.qcri.org/semeval2016/task8/).
