@@ -86,3 +86,8 @@ Mikolov et. al., NIPS, 2013.
 * [Understanding the Value of Features for Coreference Resolution](http://www.aclweb.org/anthology/D08-1031), Bengtson and Roth, EMNLP, 2008.
 * [Deterministic Coreference Resolution Based on Entity-Centric, Precision-Ranked Rules](http://www.mitpressjournals.org/doi/pdf/10.1162/COLI_a_00152), Lee et. al., CL, 2013.
 * [A Constrained Latent Variable Model for Coreference Resolution](http://aclweb.org/anthology/D/D13/D13-1057.pdf), Chang et. al., EMNLP. 2013.
+
+## Abstract Meaning Representation
+
+* [Generation that Exploits Corpus-based Statistical Knowledge](http://www.aclweb.org/anthology/P/P98/P98-1116.pdf), Langkilde and Knight, ACL, 1998.
+* [Abstract Meaning Representation for Sembanking](https://www.aclweb.org/anthology/W/W13/W13-2322), Banarescu et. al., LAW-IR, 2013.
