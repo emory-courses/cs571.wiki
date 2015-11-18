@@ -69,6 +69,7 @@ COLING, 2012.
 * [Abstract Meaning Representation for Sembanking](https://www.aclweb.org/anthology/W/W13/W13-2322), Banarescu et. al., LAW-IR, 2013.
 * [A Discriminative Graph-Based Parser for the Abstract Meaning Representation](http://www.aclweb.org/anthology/P/P14/P14-1134.pdf), Flanigan et. al., ACL, 2014.
 * [A Transition-based Algorithm for AMR Parsing](http://www.aclweb.org/anthology/N/N15/N15-1040.pdf), Wang et. al., NAACL, 2015.
+* [Boosting Transition-based AMR Parsing with Refined Actions and Auxiliary Analyzers](http://www.anthology.aclweb.org/P/P15/P15-2141.pdf), Wang et. al., ACL, 2015.
 * Resources
  * [AMR guidelines](https://github.com/amrisi/amr-guidelines/blob/master/amr.md#named-entities).
 * Tasks
