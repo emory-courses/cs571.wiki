@@ -1,11 +1,4 @@
-## Gradient Descent
-
-* [Discriminative Training Methods for Hidden Markov Models: Theory and Experiments with Perceptron Algorithms](http://www.aclweb.org/anthology/W02-1001), Collins, EMNLP, 2002.
-* [Solving Large Scale Linear Prediction Problems Using Stochastic Gradient Descent Algorithms](http://www.machinelearning.org/proceedings/icml2004/papers/12.ps), Zhang, ICML, 2004.
-* [Stochastic Gradient Descent Training for L1-regularized Log-linear Models with Cumulative Penalty](http://www.aclweb.org/anthology/P09-1054), Tsuruoka et. al., ACL, 2009.
-* [Dual Averaging Methods for Regularized Stochastic Learning and Online Optimization](http://www.jmlr.org/papers/volume11/xiao10a/xiao10a.pdf), Xiao, JMLR, 2010.
-* [Adaptive Subgradient Methods for Online Learning and Stochastic Optimization](http://www.jmlr.org/papers/volume12/duchi11a/duchi11a.pdf), Duchi et. al., JMLR, 2012.
-* [ADADELTA: An Adaptive Learning Rate Method](http://arxiv.org/pdf/1212.5701.pdf), Zeiler, arXiv:1212.5701, 2012.
+# Natural Language Processing
 
 ## Part-of-Speech Tagging
 
@@ -26,29 +19,12 @@ COLING, 2012.
 * [Online Large-Margin Training of Dependency Parsers](https://aclweb.org/anthology/P/P05/P05-1012.pdf), McDonald, ACL, 2005.
 * [Online Learning of Approximate Dependency Parsing Algorithms](http://www.aclweb.org/anthology/E06-1011), McDonald and Pereira, EACL, 2006.
 
-## Neural Network
-
-* [The Backpropagation Algorithm](http://page.mi.fu-berlin.de/rojas/neural/chapter/K7.pdf), Chapter 7 of [Neural Networks - A Systematic Introduction](http://page.mi.fu-berlin.de/rojas/neural/), Raul Rojas.
-
-## Word Embeddings
-
-* [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), Mikolov et. al., ICLR, 2013.
-* [Distributed Representations of Words and Phrases and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf), 
-Mikolov et. al., NIPS, 2013.
-* [word2vec Explained: Deriving Mikolov et al.’s Negative-Sampling Word-Embedding Method](http://arxiv.org/pdf/1402.3722v1.pdf), Goldberg and Omer Levy, arXiv:1402.3722, 2014.
-* [word2vec Parameter Learning Explained](http://arxiv.org/pdf/1411.2738v1.pdf), Rong, arXiv:1411.2738, 2014
-* [Linguistic Regularities in Sparse and Explicit Word Representations](https://aclweb.org/anthology/W/W14/W14-1618.pdf), Levy and Goldberg, CoNLL, 2014.
-
 ## Named Entity Recognition
 
 * [A Robust Risk Minimization based Named Entity Recognition System](http://www.aclweb.org/anthology/W03-0434.pdf), Zhang and Johnson, CoNLL, 2003.
 * [Design Challenges and Misconceptions in Named Entity Recognition](https://aclweb.org/anthology/W/W09/W09-1119.pdf), Ratinov and Roth, CoNLL, 2009.
 * [Word Representations: A Simple and General Method for Semi-Supervised Learning](http://www.aclweb.org/anthology/P10-1040.pdf), Turian et. al., ACL, 2010.
 * [A survey of named entity recognition and classification](http://brown.cl.uni-heidelberg.de/~sourjiko/NER_Literatur/survey.pdf), Nadeau and Sekine, LI, 2007.
-
-## Clustering
-
-* [Class-based n-gram Models of Natural Language](http://aclweb.org/anthology/J/J92/J92-4003.pdf), Brown et al., CL, 1992.
 
 ## Semantic Role Labeling
 
@@ -59,24 +35,6 @@ Mikolov et. al., NIPS, 2013.
 * [FrameNet II: Extended Theory and Practice](https://framenet2.icsi.berkeley.edu/docs/r1.5/book.pdf), Ruppenhofer, 2010.
 * [A Frames Approach To Semantic Analysis](http://lingo.stanford.edu/sag/papers/Fillmore-Baker-2011.pdf), Fillmore and Baker, 2010.
 * [Transition-based Semantic Role Labeling Using Predicate Argument Clustering](http://aclweb.org/anthology/W11-0906), Choi and Palmer, RELMS, 2011.
-
-## Sentiment Analysis
-
-* [Thumbs up? Sentiment Classification using Machine Learning Techniques](http://www.aclweb.org/anthology/W02-1011), Pang et. al., EMNLP, 2002.
-* [Seeing stars: Exploiting class relationships for sentiment categorization with respect to rating scales
-](http://www.aclweb.org/anthology/P05-1015), Pang and Lee, ACL, 2005.
-* [From Tweets to Polls: Linking Text Sentiment to Public Opinion Time Series](https://www.aaai.org/ocs/index.php/ICWSM/ICWSM10/paper/viewFile/1536/1842), O'Connor, AAAI, 2010.
-* [Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](http://www.aclweb.org/anthology/D13-1170), Socher et. al., ACL, 2013.
-* Resources
- * [Affective Norms for English Words (ANEW)](http://www.uvm.edu/~pdodds/teaching/courses/2009-08UVM-300/docs/others/everything/bradley1999a.pdf).
- * [SenticNet](http://sentic.net).
- * [SentiWordNet](http://sentiwordnet.isti.cnr.it).
- * [The General Inquirer](http://www.wjh.harvard.edu/~inquirer/).
- * [MPQA Subjectivity Lexicon](http://mpqa.cs.pitt.edu/lexicons).
- * [Opinion Mining, Sentiment Analysis and Opinion Spam Detection](https://www.cs.uic.edu/~liub/FBS/sentiment-analysis.html).
-* Tasks
- * [SemEval'14: Aspect Based Sentiment Analysis](http://alt.qcri.org/semeval2014/task4/).
- * [SemEval'15: Sentiment Analysis in Twitter](http://alt.qcri.org/semeval2015/task10/).
 
 ## Coreference Resolution
 
@@ -97,3 +55,56 @@ Mikolov et. al., NIPS, 2013.
  * [AMR guidelines](https://github.com/amrisi/amr-guidelines/blob/master/amr.md#named-entities).
 * Tasks
  * [SemEval'16: Meaning Representation Parsing](http://alt.qcri.org/semeval2016/task8/).
+
+# Machine Learning
+
+## Gradient Descent
+
+* [Discriminative Training Methods for Hidden Markov Models: Theory and Experiments with Perceptron Algorithms](http://www.aclweb.org/anthology/W02-1001), Collins, EMNLP, 2002.
+* [Solving Large Scale Linear Prediction Problems Using Stochastic Gradient Descent Algorithms](http://www.machinelearning.org/proceedings/icml2004/papers/12.ps), Zhang, ICML, 2004.
+* [Stochastic Gradient Descent Training for L1-regularized Log-linear Models with Cumulative Penalty](http://www.aclweb.org/anthology/P09-1054), Tsuruoka et. al., ACL, 2009.
+* [Dual Averaging Methods for Regularized Stochastic Learning and Online Optimization](http://www.jmlr.org/papers/volume11/xiao10a/xiao10a.pdf), Xiao, JMLR, 2010.
+* [Adaptive Subgradient Methods for Online Learning and Stochastic Optimization](http://www.jmlr.org/papers/volume12/duchi11a/duchi11a.pdf), Duchi et. al., JMLR, 2012.
+* [AdaDelta: An Adaptive Learning Rate Method](http://arxiv.org/pdf/1212.5701.pdf), Zeiler, arXiv:1212.5701, 2012.
+
+## Neural Network
+
+* [The Backpropagation Algorithm](http://page.mi.fu-berlin.de/rojas/neural/chapter/K7.pdf), Chapter 7 of [Neural Networks - A Systematic Introduction](http://page.mi.fu-berlin.de/rojas/neural/), Raul Rojas.
+
+## Clustering
+
+* [Class-based n-gram Models of Natural Language](http://aclweb.org/anthology/J/J92/J92-4003.pdf), Brown et al., CL, 1992.
+
+# Distributional Semantics
+
+## Word Embeddings
+
+* [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), Mikolov et. al., ICLR, 2013.
+* [Distributed Representations of Words and Phrases and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf), 
+Mikolov et. al., NIPS, 2013.
+* [word2vec Explained: Deriving Mikolov et al.’s Negative-Sampling Word-Embedding Method](http://arxiv.org/pdf/1402.3722v1.pdf), Goldberg and Omer Levy, arXiv:1402.3722, 2014.
+* [word2vec Parameter Learning Explained](http://arxiv.org/pdf/1411.2738v1.pdf), Rong, arXiv:1411.2738, 2014
+* [Linguistic Regularities in Sparse and Explicit Word Representations](https://aclweb.org/anthology/W/W14/W14-1618.pdf), Levy and Goldberg, CoNLL, 2014.
+
+# Applications
+
+## Sentiment Analysis
+
+* [Thumbs up? Sentiment Classification using Machine Learning Techniques](http://www.aclweb.org/anthology/W02-1011), Pang et. al., EMNLP, 2002.
+* [Seeing stars: Exploiting class relationships for sentiment categorization with respect to rating scales
+](http://www.aclweb.org/anthology/P05-1015), Pang and Lee, ACL, 2005.
+* [From Tweets to Polls: Linking Text Sentiment to Public Opinion Time Series](https://www.aaai.org/ocs/index.php/ICWSM/ICWSM10/paper/viewFile/1536/1842), O'Connor, AAAI, 2010.
+* [Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](http://www.aclweb.org/anthology/D13-1170), Socher et. al., ACL, 2013.
+* Resources
+ * [Affective Norms for English Words (ANEW)](http://www.uvm.edu/~pdodds/teaching/courses/2009-08UVM-300/docs/others/everything/bradley1999a.pdf).
+ * [SenticNet](http://sentic.net).
+ * [SentiWordNet](http://sentiwordnet.isti.cnr.it).
+ * [The General Inquirer](http://www.wjh.harvard.edu/~inquirer/).
+ * [MPQA Subjectivity Lexicon](http://mpqa.cs.pitt.edu/lexicons).
+ * [Opinion Mining, Sentiment Analysis and Opinion Spam Detection](https://www.cs.uic.edu/~liub/FBS/sentiment-analysis.html).
+* Tasks
+ * [SemEval'14: Aspect Based Sentiment Analysis](http://alt.qcri.org/semeval2014/task4/).
+ * [SemEval'15: Sentiment Analysis in Twitter](http://alt.qcri.org/semeval2015/task10/).
+
+
+
