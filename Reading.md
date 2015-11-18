@@ -76,7 +76,7 @@ COLING, 2012.
 
 ## Machine Learning
 
-### Gradient Descent Methods
+### Gradient Descent
 
 * [Discriminative Training Methods for Hidden Markov Models: Theory and Experiments with Perceptron Algorithms](http://www.aclweb.org/anthology/W02-1001), Collins, EMNLP, 2002.
 * [Solving Large Scale Linear Prediction Problems Using Stochastic Gradient Descent Algorithms](http://www.machinelearning.org/proceedings/icml2004/papers/12.ps), Zhang, ICML, 2004.
