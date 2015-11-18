@@ -1,6 +1,24 @@
-# Natural Language Processing
+## Table of Contents
 
-## Part-of-Speech Tagging
+* Natural Language Processing
+ * [Part-of-speech Tagging](#part-of-speech-tagging).
+ * [Named Entity Recognition](#named-entity-recognition).
+ * [Dependency Parsing](#dependency-parsing).
+ * [Semantic Role Labeling](#semantic-role-labeling).
+ * [Coreference Resolution](#coreference-resolution).
+ * [Abstract Meaning Representation](#abstract-meaning-representation).
+* Machine Learning
+ * [Gradient Descent](#gradient-descent).
+ * [Neural Networks](#neural-networks).
+ * [Clustering](#clustering).
+* Distributional Semantics
+ * [Word Embeddings](#word-embeddings).
+* Applications
+ * [Sentiment Analysis](#sentiment-analysis).
+
+## Natural Language Processing
+
+### Part-of-Speech Tagging
 
 * [SVMTool: A general POS tagger generator based on Support Vector Machines](http://www.cs.upc.edu/~nlp/SVMTool/lrec2004-gm.pdf), Gimenez and Marquez, LREC, 2004.
 * [Guided Learning for Bidirectional Sequence Classification](http://www.aclweb.org/anthology/P07-1096), Shen et. al., ACL, 2007.
@@ -8,7 +26,14 @@
 * [Fast and Robust Part-of-Speech Tagging Using Dynamic Model Selection](http://www.aclweb.org/anthology/P12-2071), Choi and Palmer, ACL, 2012.
 * [A Universal Part-of-Speech Tagset](http://www.lrec-conf.org/proceedings/lrec2012/pdf/274_Paper.pdf), Petrov et. al., LREC, 2012.
 
-## Dependency Parsing
+### Named Entity Recognition
+
+* [A Robust Risk Minimization based Named Entity Recognition System](http://www.aclweb.org/anthology/W03-0434.pdf), Zhang and Johnson, CoNLL, 2003.
+* [Design Challenges and Misconceptions in Named Entity Recognition](https://aclweb.org/anthology/W/W09/W09-1119.pdf), Ratinov and Roth, CoNLL, 2009.
+* [Word Representations: A Simple and General Method for Semi-Supervised Learning](http://www.aclweb.org/anthology/P10-1040.pdf), Turian et. al., ACL, 2010.
+* [A survey of named entity recognition and classification](http://brown.cl.uni-heidelberg.de/~sourjiko/NER_Literatur/survey.pdf), Nadeau and Sekine, LI, 2007.
+
+### Dependency Parsing
 
 * [Incrementality in Deterministic Dependency Parsing](http://www.aclweb.org/anthology/W04-0308.pdf), Nivre, ACL-W, 2004.
 * [An Efficient Algorithm for Projective Dependency Parsing](http://stp.lingfil.uu.se/~nivre/docs/iwpt03.pdf), Nivre, IWPT, 2003.
@@ -19,14 +44,7 @@ COLING, 2012.
 * [Online Large-Margin Training of Dependency Parsers](https://aclweb.org/anthology/P/P05/P05-1012.pdf), McDonald, ACL, 2005.
 * [Online Learning of Approximate Dependency Parsing Algorithms](http://www.aclweb.org/anthology/E06-1011), McDonald and Pereira, EACL, 2006.
 
-## Named Entity Recognition
-
-* [A Robust Risk Minimization based Named Entity Recognition System](http://www.aclweb.org/anthology/W03-0434.pdf), Zhang and Johnson, CoNLL, 2003.
-* [Design Challenges and Misconceptions in Named Entity Recognition](https://aclweb.org/anthology/W/W09/W09-1119.pdf), Ratinov and Roth, CoNLL, 2009.
-* [Word Representations: A Simple and General Method for Semi-Supervised Learning](http://www.aclweb.org/anthology/P10-1040.pdf), Turian et. al., ACL, 2010.
-* [A survey of named entity recognition and classification](http://brown.cl.uni-heidelberg.de/~sourjiko/NER_Literatur/survey.pdf), Nadeau and Sekine, LI, 2007.
-
-## Semantic Role Labeling
+### Semantic Role Labeling
 
 * [English Verb Classes and Alternations: A Preliminary Investigation](http://www.aclweb.org/anthology/J94-3013), Levin, 1993.
 * [The Proposition Bank: An Annotated Corpus of Semantic Roles. Computational Linguistics](http://www.aclweb.org/anthology/J05-1004), Palmer et al., CL, 2005.
@@ -36,7 +54,7 @@ COLING, 2012.
 * [A Frames Approach To Semantic Analysis](http://lingo.stanford.edu/sag/papers/Fillmore-Baker-2011.pdf), Fillmore and Baker, 2010.
 * [Transition-based Semantic Role Labeling Using Predicate Argument Clustering](http://aclweb.org/anthology/W11-0906), Choi and Palmer, RELMS, 2011.
 
-## Coreference Resolution
+### Coreference Resolution
 
 * [Resolving Pronoun References](http://www.utdallas.edu/~sanda/courses/Discourse/Papers/Hobbs_resolving_pronouns.pdf), Hobbs, Lingua, 1978.  
 * [An Algorithm for Pronominal Anaphora Resolution](http://www.aclweb.org/anthology/J94-4002), Lappin and Less, CL, 1994.
@@ -45,7 +63,7 @@ COLING, 2012.
 * [Deterministic Coreference Resolution Based on Entity-Centric, Precision-Ranked Rules](http://www.mitpressjournals.org/doi/pdf/10.1162/COLI_a_00152), Lee et. al., CL, 2013.
 * [A Constrained Latent Variable Model for Coreference Resolution](http://aclweb.org/anthology/D/D13/D13-1057.pdf), Chang et. al., EMNLP. 2013.
 
-## Abstract Meaning Representation
+### Abstract Meaning Representation
 
 * [Generation that Exploits Corpus-based Statistical Knowledge](http://www.aclweb.org/anthology/P/P98/P98-1116.pdf), Langkilde and Knight, ACL, 1998.
 * [Abstract Meaning Representation for Sembanking](https://www.aclweb.org/anthology/W/W13/W13-2322), Banarescu et. al., LAW-IR, 2013.
@@ -56,9 +74,9 @@ COLING, 2012.
 * Tasks
  * [SemEval'16: Meaning Representation Parsing](http://alt.qcri.org/semeval2016/task8/).
 
-# Machine Learning
+## Machine Learning
 
-## Gradient Descent
+### Gradient Descent Methods
 
 * [Discriminative Training Methods for Hidden Markov Models: Theory and Experiments with Perceptron Algorithms](http://www.aclweb.org/anthology/W02-1001), Collins, EMNLP, 2002.
 * [Solving Large Scale Linear Prediction Problems Using Stochastic Gradient Descent Algorithms](http://www.machinelearning.org/proceedings/icml2004/papers/12.ps), Zhang, ICML, 2004.
@@ -67,17 +85,17 @@ COLING, 2012.
 * [Adaptive Subgradient Methods for Online Learning and Stochastic Optimization](http://www.jmlr.org/papers/volume12/duchi11a/duchi11a.pdf), Duchi et. al., JMLR, 2012.
 * [AdaDelta: An Adaptive Learning Rate Method](http://arxiv.org/pdf/1212.5701.pdf), Zeiler, arXiv:1212.5701, 2012.
 
-## Neural Network
+### Neural Networks
 
 * [The Backpropagation Algorithm](http://page.mi.fu-berlin.de/rojas/neural/chapter/K7.pdf), Chapter 7 of [Neural Networks - A Systematic Introduction](http://page.mi.fu-berlin.de/rojas/neural/), Raul Rojas.
 
-## Clustering
+### Clustering
 
 * [Class-based n-gram Models of Natural Language](http://aclweb.org/anthology/J/J92/J92-4003.pdf), Brown et al., CL, 1992.
 
-# Distributional Semantics
+## Distributional Semantics
 
-## Word Embeddings
+### Word Embeddings
 
 * [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), Mikolov et. al., ICLR, 2013.
 * [Distributed Representations of Words and Phrases and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf), 
@@ -86,9 +104,9 @@ Mikolov et. al., NIPS, 2013.
 * [word2vec Parameter Learning Explained](http://arxiv.org/pdf/1411.2738v1.pdf), Rong, arXiv:1411.2738, 2014
 * [Linguistic Regularities in Sparse and Explicit Word Representations](https://aclweb.org/anthology/W/W14/W14-1618.pdf), Levy and Goldberg, CoNLL, 2014.
 
-# Applications
+## Applications
 
-## Sentiment Analysis
+### Sentiment Analysis
 
 * [Thumbs up? Sentiment Classification using Machine Learning Techniques](http://www.aclweb.org/anthology/W02-1011), Pang et. al., EMNLP, 2002.
 * [Seeing stars: Exploiting class relationships for sentiment categorization with respect to rating scales
@@ -105,6 +123,3 @@ Mikolov et. al., NIPS, 2013.
 * Tasks
  * [SemEval'14: Aspect Based Sentiment Analysis](http://alt.qcri.org/semeval2014/task4/).
  * [SemEval'15: Sentiment Analysis in Twitter](http://alt.qcri.org/semeval2015/task10/).
-
-
-
