@@ -89,6 +89,7 @@ COLING, 2012.
 ### Neural Networks
 
 * [The Backpropagation Algorithm](http://page.mi.fu-berlin.de/rojas/neural/chapter/K7.pdf), Chapter 7 of [Neural Networks - A Systematic Introduction](http://page.mi.fu-berlin.de/rojas/neural/), Raul Rojas.
+* [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com), Michael Nielsen.
 
 ### Clustering
 
