@@ -1,3 +1,7 @@
+# MNIST
+
+http://yann.lecun.com/exdb/mnist/
+
 # Part-of-Speech Tagging
 
 ## English
