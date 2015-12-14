@@ -1,7 +1,3 @@
-# MNIST
-
-http://yann.lecun.com/exdb/mnist/
-
 # Part-of-Speech Tagging
 
 ## English
@@ -90,3 +86,9 @@ The Wall Street Journal corpus from [Penn Treebank III](https://catalog.ldc.upen
 * [Parsing English into Abstract Meaning Representation Using Syntax-Based Machine Translation](http://aclweb.org/anthology/D15-1136), Pust et. al., EMNLP, 2015
 * [Boosting Transition-based AMR Parsing with Refined Actions and Auxiliary Analyzers](http://aclweb.org/anthology/P15-2141), Wang et. al., ACL, 2015.
 * [Robust Subgraph Generation Improves Abstract Meaning Representation Parsing](http://aclweb.org/anthology/P15-1095), Werling et. al., ACL, 2015.
+
+
+# MNIST
+
+http://yann.lecun.com/exdb/mnist/
+
