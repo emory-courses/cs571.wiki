@@ -123,6 +123,7 @@ Mikolov et. al., NIPS, 2013.
  * [The General Inquirer](http://www.wjh.harvard.edu/~inquirer/).
  * [MPQA Subjectivity Lexicon](http://mpqa.cs.pitt.edu/lexicons).
  * [Opinion Mining, Sentiment Analysis and Opinion Spam Detection](https://www.cs.uic.edu/~liub/FBS/sentiment-analysis.html).
+ * [Sentiment Symposium Tutorial](http://sentiment.christopherpotts.net).
 * Tasks
  * [SemEval'14: Aspect Based Sentiment Analysis](http://alt.qcri.org/semeval2014/task4/).
  * [SemEval'15: Sentiment Analysis in Twitter](http://alt.qcri.org/semeval2015/task10/).
