@@ -2,4 +2,5 @@
 
 * Bag-of-words
 * TF-IDF
-* Linear classification
+* Similarity measurements
+* Clustering algorithms
