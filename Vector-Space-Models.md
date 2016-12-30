@@ -2,3 +2,8 @@
 
 * [Scoring, term weighting & the vector space model](http://nlp.stanford.edu/IR-book/pdf/06vect.pdf), Manning, 2009.
 * [Flat clustering](http://nlp.stanford.edu/IR-book/pdf/16flat.pdf), Manning, 2009.
+
+## Presentation
+
+* [K-means++: The Advantages of Careful Seeding](http://ilpubs.stanford.edu:8090/778/1/2006-13.pdf), Arthur and Vassilvitskii, SODA, 2007.
+* [Learning the K in K-means](https://papers.nips.cc/paper/2526-learning-the-k-in-k-means.pdf), Hamerly and Elkan, NIPS, 2003.
