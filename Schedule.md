@@ -3,7 +3,7 @@
 |01/11| [Introduction](http://mathcs.emory.edu/~choi/courses/cs571/slides/introduction.pdf) | [ex]() | [quiz 0](Quizzes#quiz-0) |
 |01/16| Martin Luther King Day | |
 |01/18| [Vector Space Models](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Vector-Space-Models) | |
-|01/23| [Document Classification](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
+|01/23| [Document Classification](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Document-Classification) | |
 |01/25| [Distributional Semantics](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | [quiz 1](Quizzes#quiz-1) |
 |01/30| [Sentiment Analysis](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]()| [hw1]() |
 |02/01| [Part-of-Speech Tagging](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | [quiz 2](Quizzes#quiz-2) |
