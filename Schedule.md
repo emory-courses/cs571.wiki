@@ -12,7 +12,7 @@
 |02/13| [Dependency Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | [hw2]() |
 |02/15| [Scheduled Sampling](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
 |02/20| [Semantic Role Labeling](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
-|02/22| [Coreference Resolution](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
+|02/22| [Coreference Resolution](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Coreference-Resolution) | |
 |02/27| [Entity Linking](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
 |03/01| Proposal Design | | |
 |03/06| Spring Break | | |
