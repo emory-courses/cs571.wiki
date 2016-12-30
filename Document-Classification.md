@@ -8,5 +8,5 @@
 
 ## Presentation
 
-* [AdaDelta: An Adaptive Learning Rate Method](http://arxiv.org/pdf/1212.5701.pdf), Zeiler, arXiv:1212.5701, 2012.
+* [AdaDelta: An Adaptive Learning Rate Method](https://arxiv.org/abs/1212.5701), Zeiler, arXiv:1212.5701, 2012.
 * [ADAM: A Method For Stochastic Optimization](https://arxiv.org/abs/1412.6980), Kingma and Ba, ICLR, 2015.
