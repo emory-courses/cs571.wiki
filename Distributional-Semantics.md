@@ -1,7 +1,7 @@
 ## Reading
 
-* [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf), Mikolov et. al., ICLR, 2013.
-* [Distributed Representations of Words and Phrases and their Compositionality](http://arxiv.org/pdf/1310.4546.pdf), 
+* [Efficient Estimation of Word Representations in Vector Space](https://arxiv.org/abs/1301.3781), Mikolov et. al., ICLR, 2013.
+* [Distributed Representations of Words and Phrases and their Compositionality](https://papers.nips.cc/paper/5021-distributed-representations-of-words-and-phrases-and-their-compositionality.pdf), 
 Mikolov et. al., NIPS, 2013.
 * [word2vec Explained: Deriving Mikolov et al.’s Negative-Sampling Word-Embedding Method](http://arxiv.org/pdf/1402.3722v1.pdf), Goldberg and Omer Levy, arXiv:1402.3722, 2014.
 * [word2vec Parameter Learning Explained](http://arxiv.org/pdf/1411.2738v1.pdf), Rong, arXiv:1411.2738, 2014
