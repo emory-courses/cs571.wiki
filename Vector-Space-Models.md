@@ -1,9 +1,4 @@
-## Reading
+# Reading
 
-* [Scoring, Term Weighting & the Vector Space Model](http://nlp.stanford.edu/IR-book/pdf/06vect.pdf), Manning, 2009.
-* [Flat Clustering](http://nlp.stanford.edu/IR-book/pdf/16flat.pdf), Manning, 2009.
-
-## Presentation
-
-* [K-means++: The Advantages of Careful Seeding](http://ilpubs.stanford.edu:8090/778/1/2006-13.pdf), Arthur and Vassilvitskii, SODA, 2007.
-* [Learning the K in K-means](https://papers.nips.cc/paper/2526-learning-the-k-in-k-means.pdf), Hamerly and Elkan, NIPS, 2003.
+* [Scoring, Term Weighting & the Vector Space Model](http://nlp.stanford.edu/IR-book/pdf/06vect.pdf), Manning, Introduction to IR, 2009.
+* [From Frequency to Meaning: Vector Space Models of Semantics](https://www.jair.org/media/2934/live-2934-4846-jair.pdf), Turney and Pantel, JAIR, 2010.
