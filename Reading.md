@@ -44,16 +44,6 @@ COLING, 2012.
 * [Online Large-Margin Training of Dependency Parsers](https://aclweb.org/anthology/P/P05/P05-1012.pdf), McDonald, ACL, 2005.
 * [Online Learning of Approximate Dependency Parsing Algorithms](http://www.aclweb.org/anthology/E06-1011), McDonald and Pereira, EACL, 2006.
 
-### Semantic Role Labeling
-
-* [English Verb Classes and Alternations: A Preliminary Investigation](http://www.aclweb.org/anthology/J94-3013), Levin, 1993.
-* [The Proposition Bank: An Annotated Corpus of Semantic Roles. Computational Linguistics](http://www.aclweb.org/anthology/J05-1004), Palmer et al., CL, 2005.
-* [Towards Robust Semantic Role Labeling](https://aclweb.org/anthology/J/J08/J08-2006.pdf), Pradhan et al., CL, 2008.
-* [Dependency-based Semantic Role Labeling of PropBank](http://www.aclweb.org/anthology/D08-1008), Johansson and Nugues, EMNLP, 2008.
-* [FrameNet II: Extended Theory and Practice](https://framenet2.icsi.berkeley.edu/docs/r1.5/book.pdf), Ruppenhofer, 2010.
-* [A Frames Approach To Semantic Analysis](http://lingo.stanford.edu/sag/papers/Fillmore-Baker-2011.pdf), Fillmore and Baker, 2010.
-* [Transition-based Semantic Role Labeling Using Predicate Argument Clustering](http://aclweb.org/anthology/W11-0906), Choi and Palmer, RELMS, 2011.
-
 ### Coreference Resolution
 
 * [Resolving Pronoun References](http://www.utdallas.edu/~sanda/courses/Discourse/Papers/Hobbs_resolving_pronouns.pdf), Hobbs, Lingua, 1978.<sup>*</sup>
