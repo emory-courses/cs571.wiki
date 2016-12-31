@@ -9,3 +9,4 @@ Mikolov et. al., NIPS, 2013.
 ## Presentation
 
 * [Linguistic Regularities in Sparse and Explicit Word Representations](https://aclweb.org/anthology/W/W14/W14-1618.pdf), Levy and Goldberg, CoNLL, 2014.
+* [Indexing by Latent Semantic Analysis](http://citeseer.ist.psu.edu/viewdoc/download;jsessionid=CF2D6DF155CD80A3D608CCA65DCAA913?doi=10.1.1.108.8490&rep=rep1&type=pdf), Deerwester et al., ASIA, 1990.
