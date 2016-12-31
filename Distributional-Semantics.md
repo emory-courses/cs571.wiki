@@ -1,5 +1,7 @@
 ## Reading
 
+* [Class-based n-gram Models of Natural Language](http://aclweb.org/anthology/J/J92/J92-4003.pdf), Brown et al., CL, 1992.
+
 * [Efficient Estimation of Word Representations in Vector Space](https://arxiv.org/abs/1301.3781), Mikolov et. al., ICLR, 2013.
 * [Distributed Representations of Words and Phrases and their Compositionality](https://papers.nips.cc/paper/5021-distributed-representations-of-words-and-phrases-and-their-compositionality.pdf), 
 Mikolov et. al., NIPS, 2013.
