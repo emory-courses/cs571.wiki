@@ -2,14 +2,14 @@
 |:---:|---|---|---|
 |01/11| [Introduction](http://mathcs.emory.edu/~choi/courses/cs571/slides/introduction.pdf) | [ex]() | |
 |01/16| Martin Luther King Day | |
-|01/18| [Vector Space Models](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Vector-Space-Models) | |
+|01/18| [Vector Space Models](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Vector-Space-Models) | [hw1]() |
 |01/23| [Distributional Semantics](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Distributional-Semantics) | |
 |01/25| [Distributional Semantics](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Distributional-Semantics) | |
-|01/30| [Gradient Descent](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Gradient-Descent)| [hw1]() |
-|02/01| [Sentiment Analysis](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]()| [hw1]() |
+|01/30| [Gradient Descent](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Gradient-Descent)| |
+|02/01| [Sentiment Analysis](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]()| |
 |02/06| [Part-of-Speech Tagging](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
 |02/08| [Named Entity Recognition](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
-|02/13| [Dependency Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | [hw2]() |
+|02/13| [Dependency Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
 |02/15| [Scheduled Sampling](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
 |02/20| [Coreference Resolution](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Coreference-Resolution) | |
 |02/22| [Coreference Resolution](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Coreference-Resolution) | |
