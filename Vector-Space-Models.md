@@ -1,4 +1,4 @@
-## Vector Space Models
+## Vector Space Model
 
 * [Scoring, Term Weighting & the Vector Space Model](http://nlp.stanford.edu/IR-book/pdf/06vect.pdf), Manning, Introduction to IR, 2009.
 
