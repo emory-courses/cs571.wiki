@@ -2,9 +2,10 @@
 
 * [Scoring, Term Weighting & the Vector Space Model](http://nlp.stanford.edu/IR-book/pdf/06vect.pdf), Manning, Introduction to IR, 2009.
 
-## Partition-based Clustering
+## Clustering
 
 * [Flat Clustering](http://nlp.stanford.edu/IR-book/pdf/16flat.pdf), Manning, Introduction to IR, 2009.
+* [Hierarchical Clustering](http://nlp.stanford.edu/IR-book/pdf/17hier.pdf), Manning, Introduction to IR, 2009.
 
 ## Supplementary
 
