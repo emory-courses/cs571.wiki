@@ -1,1 +1,1 @@
-Brown vs word embeddings
+Minimum spanning tree on word embeddings
