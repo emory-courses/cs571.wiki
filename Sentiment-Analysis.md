@@ -1,5 +1,10 @@
 ## Document Classification
 
+## Document Classification
+
+* [Convolutional Neural Networks for Sentence Classification](http://www.aclweb.org/anthology/D14-1181), Kim, EMNLP, 2014.
+* [A Convolutional Neural Network for Modelling Sentences](http://www.aclweb.org/anthology/P14-1062), Kalchbrenner et al., ACL, 2014.
+
 ## Sentiment Analysis
 
 * [Thumbs up? Sentiment Classification using Machine Learning Techniques](http://www.aclweb.org/anthology/W02-1011), Pang et. al., EMNLP, 2002.
