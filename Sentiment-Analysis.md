@@ -1,3 +1,10 @@
+## Benchmark 1
+
+The [Stanford Sentiment Treebank](http://nlp.stanford.edu/sentiment/treebank.html) corpus (accuracies).
+| Model | ACC |
+|---|:-:|
+| Fernandes et al. (2014)   | 70.51 |
+
 ## Document Classification
 
 ## Document Classification
