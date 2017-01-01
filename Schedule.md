@@ -20,14 +20,14 @@
 |03/13| Proposal Presentations | | |
 |03/15| Proposal Presentations | | |
 |03/20| [Computational Grammars](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
-|03/22| [Computational Grammars](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
+|03/22| [Computational Grammars](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | [hw6](Homework-6) |
 |03/27| [Meaning Representations](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
-|03/29| [Meaning Representations](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
-|04/03| [Question Answering](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
-|04/05| [Question Answering](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
-|04/10| [Semantic Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
-|04/12| [Language Models](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
-|04/17| [Sequence-to-Sequence Models](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
+|03/29| [Meaning Representations](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | [hw7](Homework-7) | |
+|04/03| [Semantic Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
+|04/05| [Semantic Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | [hw8](Homework-8) |
+|04/10| [Question Answering](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
+|04/12| [Question Answering](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
+|04/17| Project Presentations | | |
 |04/19| Project Presentations | | |
-|04/24| Project Presentations | | |
+|04/24| [Language Generation](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
 |05/02| Project Report | | |
