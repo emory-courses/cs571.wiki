@@ -1,6 +1,6 @@
 ## General
 
-* Class hours and location: MW 4:00 - 5:15pm, MSC W303.
+* Class hours and location: MW 4:00 - 5:15pm, MSC W302.
 * Prerequisites: undergraduate level of artificial intelligence, machine learning, natural language processing, information retrieval, or their equivalence.
 
 ## Instructor
