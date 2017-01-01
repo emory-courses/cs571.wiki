@@ -2,9 +2,9 @@
 |:---:|---|---|---|
 |01/11| [Introduction](http://mathcs.emory.edu/~choi/courses/cs571/slides/introduction.pdf) | [ex]() | |
 |01/16| Martin Luther King Day | |
-|01/18| [Vector Space Models](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Vector-Space-Models) | [hw1]() |
+|01/18| [Vector Space Models](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Vector-Space-Models) | [hw1](Homework-1) |
 |01/23| [Distributional Semantics](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Distributional-Semantics) | |
-|01/25| [Distributional Semantics](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Distributional-Semantics) | |
+|01/25| [Distributional Semantics](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Distributional-Semantics) | [hw2](Homework-2) |
 |01/30| [Gradient Descent](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Gradient-Descent)| |
 |02/01| [Sentiment Analysis](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]()| |
 |02/06| [Part-of-Speech Tagging](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
