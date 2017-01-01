@@ -8,9 +8,9 @@
 |01/30| [Gradient Descent](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Gradient-Descent)| |
 |02/01| [Document Classification](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]()| [hw3](Homework-3) |
 |02/06| [Part-of-Speech Tagging](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
-|02/08| [Named Entity Recognition](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
+|02/08| [Named Entity Recognition](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | [hw4](Homework-4) |
 |02/13| [Dependency Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
-|02/15| [Scheduled Sampling](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
+|02/15| [Dependency Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | [hw5](Homework-5) |
 |02/20| [Coreference Resolution](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Coreference-Resolution) | |
 |02/22| [Coreference Resolution](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Coreference-Resolution) | |
 |02/27| [Entity Linking](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
@@ -20,12 +20,12 @@
 |03/13| Proposal Presentations | | |
 |03/15| Proposal Presentations | | |
 |03/20| [Computational Grammars](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
-|03/22| [Semantic Role Labeling](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Semantic-Role-Labeling) | |
+|03/22| [Computational Grammars](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
 |03/27| [Meaning Representations](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
 |03/29| [Meaning Representations](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
-|04/03| [Semantic Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
+|04/03| [Question Answering](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
 |04/05| [Question Answering](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
-|04/10| [Question Answering](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
+|04/10| [Semantic Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
 |04/12| [Language Models](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
 |04/17| [Sequence-to-Sequence Models](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
 |04/19| Project Presentations | | |
