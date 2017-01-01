@@ -5,5 +5,3 @@ This is a graduate course in computer science, studying topics in natural Langua
 
 * [Syllabus](Syllabus).
 * [Schedule](Schedule).
-* [Reading](Reading).
-* [Quizzes](Quizzes).
