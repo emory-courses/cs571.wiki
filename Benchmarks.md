@@ -20,7 +20,7 @@ The Wall Street Journal corpus from [Penn Treebank III](https://catalog.ldc.upen
 | Søgaard (2011)          | 97.50 |   -   | O |
 | Tsuboi (2014)           | 97.51 | 91.64 | O |
 | Choi (2016)             | 97.64 | **92.03** | O |
-| Ling et al. (2015)      | 97.78 |   -   | O |
+| Ling et al. (2015)      | **97.78** |   -   | O |
 
 * [Guided Learning for Bidirectional Sequence Classification](http://www.aclweb.org/anthology/P07-1096), Shen et al., ACL, 2007.
 * [Semi-supervised Training for the Averaged Perceptron POS Tagger](http://www.aclweb.org/anthology/E09-1087), Spoustová et al., EACL, 2009
