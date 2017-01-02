@@ -1,6 +1,7 @@
 ## Table of Contents
 
 * [Part-of-speech tagging](#part-of-speech-tagging).
+* [Sentiment analysis](#sentiment-analysis).
 
 ## Part-of-Speech Tagging
 
