@@ -32,6 +32,28 @@ The Wall Street Journal corpus from [Penn Treebank III](https://catalog.ldc.upen
 * [Finding Function in Form: Compositional Character Models for Open Vocabulary Word Representation](https://aclweb.org/anthology/D15-1176), Ling et al., EMNLP, 2015.
 * [Dynamic Feature Induction: The Last Gist to the State-of-the-Art](https://www.aclweb.org/anthology/N16-1031), Choi, NAACL, 2016.
 
+## Sentiment Analysis
+
+The [Stanford Sentiment Treebank](http://nlp.stanford.edu/sentiment/treebank.html) (accuracies).
+
+| Model | Fine-grained | Binary |
+|---|:-:|:-:|
+| Socher et al. (2013)       | 45.7 | 85.4 |
+| Kim (2014)                 | 48.0 | 87.2 |
+| Kalchbrenner et al. (2014) | 48.5 | 86.8 |
+| Le and Mikolov (2014)      | 48.7 | 87.8 |
+| Shin et al. (2016)         | 48.8 | -    |
+| Yin and Schütze (2015)     | **49.6** | **89.4** |
+
+* [Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](http://www.aclweb.org/anthology/D13-1170), Socher et al., ACL, 2013.
+* [Distributed Representations of Sentences and Documents](http://www.jmlr.org/proceedings/papers/v32/le14.pdf), Le and Mikolov, ICML, 2014.
+* [A Convolutional Neural Network for Modelling Sentences](http://www.aclweb.org/anthology/P14-1062), Kalchbrenner et al., ACL, 2014.
+* [Convolutional Neural Networks for Sentence Classification](http://www.aclweb.org/anthology/D14-1181), Kim, EMNLP, 2014.
+* [Multichannel Variable-Size Convolution for Sentence Classification](http://www.aclweb.org/anthology/K15-1021), Yin and Schütze, CoNLL, 2015.
+* [Lexicon Integrated CNN Models with Attention for Sentiment Analysis](https://arxiv.org/abs/1610.06272), Shin et al., ArXiv, 2016.
+
+
+
 # Named Entity Recognition
 
 ## English
