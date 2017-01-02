@@ -22,7 +22,7 @@ The [Stanford Sentiment Treebank](http://nlp.stanford.edu/sentiment/treebank.htm
 | Kalchbrenner et al. (2014) | 48.5 | 86.8 |
 | Le and Mikolov (2014)      | 48.7 | 87.8 |
 | Shin et al. (2016)         | 48.8 | -    |
-| Yin and Schütze (2015)     | 49.6 | 89.4 |
+| Yin and Schütze (2015)     | **49.6** | **89.4** |
 
 The [SemEval-2016 Task 4](http://alt.qcri.org/semeval2016/task4/) dataset (average F1 scores).
 
@@ -30,7 +30,7 @@ The [SemEval-2016 Task 4](http://alt.qcri.org/semeval2016/task4/) dataset (avera
 |---|:-:|:-:|
 | Rouvier and Favre (2016) | 63.0 |
 | Deriu et al. (2016)      | 63.3 |
-| Shin et al. (2016)       | 63.8 |
+| Shin et al. (2016)       | **63.8** |
 
 * [Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](http://www.aclweb.org/anthology/D13-1170), Socher et al., ACL, 2013.
 * [Distributed Representations of Sentences and Documents](http://www.jmlr.org/proceedings/papers/v32/le14.pdf), Le and Mikolov, ICML, 2014.
