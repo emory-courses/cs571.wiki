@@ -1,11 +1,9 @@
-# Table of Contents
+## Table of Contents
 
 * [Part-of-speech tagging](#part-of-speech-tagging).
 
 
-# Part-of-Speech Tagging
-
-## English
+## Part-of-Speech Tagging
 
 The Wall Street Journal corpus from [Penn Treebank III](https://catalog.ldc.upenn.edu/LDC99T42) (accuracies).
 
@@ -34,8 +32,6 @@ The Wall Street Journal corpus from [Penn Treebank III](https://catalog.ldc.upen
 * [An Improved Tag Dictionary for Faster Part-of-Speech Tagging](http://aclweb.org/anthology/D15-1151), Moore, EMNLP, 2015.
 * [Finding Function in Form: Compositional Character Models for Open Vocabulary Word Representation](https://aclweb.org/anthology/D15-1176), Ling et al., EMNLP, 2015.
 * [Dynamic Feature Induction: The Last Gist to the State-of-the-Art](https://www.aclweb.org/anthology/N16-1031), Choi, NAACL, 2016.
-
-## Chinese
 
 [Chinese Treebank 5](https://catalog.ldc.upenn.edu/LDC2005T01).
 
