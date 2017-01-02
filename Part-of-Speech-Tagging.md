@@ -7,4 +7,4 @@
 
 ## Resources
 
-* [Benchmark](Benchmarks#Part-of-Speech-Tagging).
+* [Benchmark](Benchmarks#part-of-speech-tagging).
