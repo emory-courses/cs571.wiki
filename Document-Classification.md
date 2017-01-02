@@ -26,7 +26,7 @@ The [Stanford Sentiment Treebank](http://nlp.stanford.edu/sentiment/treebank.htm
 
 The [SemEval-2016 Task 4](http://alt.qcri.org/semeval2016/task4/) dataset (average F1 scores).
 
-| Model | Avg. F1 |
+| Model | F1 |
 |---|:-:|:-:|
 | Rouvier and Favre (2016) | 63.0 |
 | Deriu et al. (2016)      | 63.3 |
