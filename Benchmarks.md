@@ -1,6 +1,7 @@
 ## Table of Contents
 
 * [Part-of-speech tagging](#part-of-speech-tagging).
+* [Named entity recognition](#named-entity-recognition).
 * [Sentiment analysis](#sentiment-analysis).
 
 ## Part-of-Speech Tagging
@@ -33,6 +34,32 @@ The Wall Street Journal corpus from [Penn Treebank III](https://catalog.ldc.upen
 * [Finding Function in Form: Compositional Character Models for Open Vocabulary Word Representation](https://aclweb.org/anthology/D15-1176), Ling et al., EMNLP, 2015.
 * [Dynamic Feature Induction: The Last Gist to the State-of-the-Art](https://www.aclweb.org/anthology/N16-1031), Choi, NAACL, 2016.
 
+## Named Entity Recognition
+
+The [CoNLL'03](http://www.cnts.ua.ac.be/conll2003/ner/) shared task dataset: English (F1 scores).
+
+| Approach | F1 | EXT |
+|---|:-:|:-:|
+| Suzuki and Isozaki (2008) | 89.92 | O |
+| Turian et al. (2010)      | 90.36 | O |
+| Ratinov and Roth (2009)   | 90.57 |   |
+| Lin and Wu (2009)         | 90.90 | O |
+| Passos et al. (2014)      | 90.90 | O |
+| Lample et al. (2016)      | 90.94 |   |
+| Choi (2016)               | 91.00 |   |
+| Suzuki et al. (2016)      | 91.02 | O |
+| Chiu and Nichols          | **91.62** (± 0.33) | O |
+
+* [Semi-Supervised Sequential Labeling and Segmentation using Giga-word Scale Unlabeled Data](https://aclweb.org/anthology/P08-1076), Suzuki and Isozaki, ACL, 2008.
+* [Phrase Clustering for Discriminative Learning](https://www.aclweb.org/anthology/P09-1116), Lin and Wu, ACL, 2009.
+* [Design Challenges and Misconceptions in Named Entity Recognition](http://www.aclweb.org/anthology/W09-1119), Ratinov and Roth, CoNLL, 2009.
+* [Word Representations: A Simple and General Method for Semi-Supervised Learning](http://www.aclweb.org/anthology/P10-1040), Turian et al., ACL, 2010.
+* [Learning Condensed Feature Representations from Large Unsupervised Data Sets for Supervised Learning](http://www.aclweb.org/anthology/P11-2112), Suzuki, ACL, 2011.
+* [Lexicon Infused Phrase Embeddings for Named Entity Resolution](http://www.aclweb.org/anthology/W14-1609), Passos et al., CoNLL, 2014.
+* [Dynamic Feature Induction: The Last Gist to the State-of-the-Art](https://www.aclweb.org/anthology/N16-1031), Choi, NAACL, 2016.
+* [Neural Architectures for Named Entity Recognition](), Lample et al., NAACL, 2016.
+* [Named Entity Recognition with Bidirectional LSTM-CNNs](https://www.aclweb.org/anthology/Q16-1026), Chiu and Nichols, TACL, 2016.
+
 ## Sentiment Analysis
 
 The [Stanford Sentiment Treebank](http://nlp.stanford.edu/sentiment/treebank.html) (accuracies).
@@ -54,20 +81,7 @@ The [Stanford Sentiment Treebank](http://nlp.stanford.edu/sentiment/treebank.htm
 * [Lexicon Integrated CNN Models with Attention for Sentiment Analysis](https://arxiv.org/abs/1610.06272), Shin et al., ArXiv, 2016.
 
 
-
-# Named Entity Recognition
-
-## English
-
-Corpus from [CoNLL'03](http://www.cnts.ua.ac.be/conll2003/ner/).
-
-* [Named entity recognition with document-specific KB tag gazetteers](http://aclweb.org/anthology/D15-1058), Radford et. al., EMNLP, 2015
-
-
-
-
-
-# Dependency Parsing
+## Dependency Parsing
 
 ## English
 
