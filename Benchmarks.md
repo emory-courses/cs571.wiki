@@ -6,7 +6,7 @@
 
 ## Part-of-Speech Tagging
 
-The Wall Street Journal corpus from [Penn Treebank III](https://catalog.ldc.upenn.edu/LDC99T42) (accuracies).
+The [Penn Treebank III](https://catalog.ldc.upenn.edu/LDC99T42): Wall Street Journal (accuracies).
 
 * Training: sections 0-18.
 * Development: sections 19-21.
