@@ -47,7 +47,7 @@ The [CoNLL'03](http://www.cnts.ua.ac.be/conll2003/ner/) shared task dataset: Eng
 | Passos et al. (2014)      | 90.90 | O |
 | Lample et al. (2016)      | 90.94 |   |
 | Choi (2016)               | 91.00 |   |
-| Suzuki et al. (2016)      | 91.02 | O |
+| Suzuki et al. (2011)      | 91.02 | O |
 | Chiu and Nichols          | **91.62** (± 0.33) | O |
 
 * [Semi-Supervised Sequential Labeling and Segmentation using Giga-word Scale Unlabeled Data](https://aclweb.org/anthology/P08-1076), Suzuki and Isozaki, ACL, 2008.
