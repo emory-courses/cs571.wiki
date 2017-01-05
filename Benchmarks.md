@@ -74,23 +74,24 @@ The [Penn Treebank III](https://catalog.ldc.upenn.edu/LDC99T42): Wall Street Jou
 | Honnibal et al. (2013)    | 91.1  | 88.9  | T | |
 | Zhang and Zhang (2015)    | 91.80 | 90.68 | T | |
 | Zhang and Nivre (2011)    | 92.9  | 91.8  | T | |
+| Choi and McCallum (2013)  | 92.96 | 91.93 | T | |
 | Koo and Collins (2010)    | 93.04 |   -   | G | |
 | Ma et al. (2014)          | 93.06 |   -   | T | |
-| Koo et al. (2008)         | 93.16 |   -   | G | &checkmark; |
-| Chen et al. (2009)        | 93.16 |   -   | G | &checkmark; |
-| Li et al. (2014)          | 93.19 |   -   | G | &checkmark; |
-| Zhou et al. (2015)        | 93.28 | 92.35 | T | &checkmark; |
-| Pei et. al. (2015)        | 93.29 | 92.13 | G | &checkmark; |
-| Carreras et al. (2008)    | 93.5  |   -   | G | &checkmark; |
-| Chen et al. (2013)        | 93.77 |   -   | G | &checkmark; |
-| Suzuki et al. (2009)      | 93.79 |   -   | G | &checkmark; |
-| Suzuki et al. (2011)      | 94.22 |   -   | G | &checkmark; |
+| Koo et al. (2008)         | 93.16 |   -   | G | O |
+| Chen et al. (2009)        | 93.16 |   -   | G | O |
+| Li et al. (2014)          | 93.19 |   -   | G | O |
+| Zhou et al. (2015)        | 93.28 | 92.35 | T | O |
+| Pei et. al. (2015)        | 93.29 | 92.13 | G | O |
+| Carreras et al. (2008)    | 93.5  |   -   | G | O |
+| Chen et al. (2013)        | 93.77 |   -   | G | O |
+| Suzuki et al. (2009)      | 93.79 |   -   | G | O |
+| Suzuki et al. (2011)      | 94.22 |   -   | G | O |
 
 | Stanford | UAS | LAS | T/G | EXT |
 |---|:-:|:-:|:-:|:-:|
 | Goldberg and Nivre (2012) | 90.96 | 88.72 | T | |
 | Honnibal et al. (2013)          | 91.0  | 88.9  | T | |
-| Chen and Manning (2014)         | 91.8  | 89.6  | T | &checkmark; |
+| Chen and Manning (2014)         | 91.8  | 89.6  | T | |
 | Zhang and Nivre (2011)          | 93.5  | 91.9  | T | |
 | Kiperwasser and Goldberg (2015) | 92.45 |   -   | | | |
 | Dyer et. al. (2015)             | 93.1  | 90.9  | | | |
@@ -104,6 +105,7 @@ The [Penn Treebank III](https://catalog.ldc.upenn.edu/LDC99T42): Wall Street Jou
 * [Learning Condensed Feature Representations from Large Unsupervised Data Sets for Supervised Learning](http://www.aclweb.org/anthology/P11-2112), Suzuki et al., ACL, 2011.
 * [Transition-based Dependency Parsing with Rich Non-local Features](http://www.anthology.aclweb.org/P11-2033), Zhang and Nivre, ACL, 2011.
 * [A Dynamic Oracle for Arc-Eager Dependency Parsing](http://www.aclweb.org/anthology/C12-1059), Goldberg and Nivre, COLING, 2012.
+* [Transition-based Dependency Parsing with Selectional Branching](http://anthology.aclweb.org/P13-1104), Choi and McCallum, ACL, 2013.
 * [Semi-supervised Feature Transformation for Dependency Parsing](http://www.aclweb.org/anthology/D13-1129), Chen et al., EMNLP, 2013.
 * [Ambiguity-aware Ensemble Training for Semi-supervised Dependency Parsing](http://www.aclweb.org/anthology/P14-1043), Li et al., ACL, 2014.
 * [Punctuation Processing for Projective Dependency Parsing](https://aclweb.org/anthology/P14-2128), Ma et al., ACL, 2014.
