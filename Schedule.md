@@ -8,7 +8,7 @@
 |01/30| [Gradient Descent](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Gradient-Descent)| |
 |02/01| [Document Classification](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Document-Classification)| [hw3](Homework-3) |
 |02/06| [Part-of-Speech Tagging](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Part-of-Speech-Tagging) | |
-|02/08| [Named Entity Recognition](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | [hw4](Homework-4) |
+|02/08| [Named Entity Recognition](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Named-Entity-Recognition) | [hw4](Homework-4) |
 |02/13| [Dependency Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
 |02/15| [Dependency Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | [hw5](Homework-5) |
 |02/20| [Coreference Resolution](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Coreference-Resolution) | |
