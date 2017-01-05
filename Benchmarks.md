@@ -2,6 +2,7 @@
 
 * [Part-of-speech tagging](#part-of-speech-tagging).
 * [Named entity recognition](#named-entity-recognition).
+* [Dependency parsing](#dependency-parsing).
 * [Sentiment analysis](#sentiment-analysis).
 
 ## Part-of-Speech Tagging
@@ -59,6 +60,61 @@ The [CoNLL'03](http://www.cnts.ua.ac.be/conll2003/ner/) shared task dataset: Eng
 * [Dynamic Feature Induction: The Last Gist to the State-of-the-Art](https://www.aclweb.org/anthology/N16-1031), Choi, NAACL, 2016.
 * [Neural Architectures for Named Entity Recognition](), Lample et al., NAACL, 2016.
 * [Named Entity Recognition with Bidirectional LSTM-CNNs](https://www.aclweb.org/anthology/Q16-1026), Chiu and Nichols, TACL, 2016.
+
+## Dependency Parsing
+
+The [Penn Treebank III](https://catalog.ldc.upenn.edu/LDC99T42): Wall Street Journal (attachment scores).
+
+* Training: sections 2-21.
+* Development: sections 22.
+* EvaluationL sections 23.
+
+| Y&M Headrules | UAS | LAS | T/G | EXT |
+|---|:-:|:-:|:-:|:-:|
+| Honnibal et al. (2013)    | 91.1  | 88.9  | T | |
+| Zhang and Zhang (2015)    | 91.80 | 90.68 | T | |
+| Zhang and Nivre (2011)    | 92.9  | 91.8  | T | |
+| Koo and Collins (2010)    | 93.04 |   -   | G | |
+| Ma et al. (2014)          | 93.06 |   -   | T | |
+| Koo et al. (2008)         | 93.16 |   -   | G | &checkmark; |
+| Chen et al. (2009)        | 93.16 |   -   | G | &checkmark; |
+| Li et al. (2014)          | 93.19 |   -   | G | &checkmark; |
+| Zhou et al. (2015)        | 93.28 | 92.35 | T | &checkmark; |
+| Pei et. al. (2015)        | 93.29 | 92.13 | G | &checkmark; |
+| Carreras et al. (2008)    | 93.5  |   -   | G | &checkmark; |
+| Chen et al. (2013)        | 93.77 |   -   | G | &checkmark; |
+| Suzuki et al. (2009)      | 93.79 |   -   | G | &checkmark; |
+| Suzuki et al. (2011)      | 94.22 |   -   | G | &checkmark; |
+
+| Stanford | UAS | LAS | T/G | EXT |
+|---|:-:|:-:|:-:|:-:|
+| Goldberg and Nivre (2012) | 90.96 | 88.72 | T | |
+| Honnibal et al. (2013)          | 91.0  | 88.9  | T | |
+| Chen and Manning (2014)         | 91.8  | 89.6  | T | &checkmark; |
+| Zhang and Nivre (2011)          | 93.5  | 91.9  | T | |
+| Kiperwasser and Goldberg (2015) | 92.45 |   -   | | | |
+| Dyer et. al. (2015)             | 93.1  | 90.9  | | | |
+| Weiss et. al. (2015)            | 94.26 | 92.41 | | | |
+
+* [Simple Semi-supervised Dependency Parsing](http://aclweb.org/anthology/P08-1068), Koo et al., ACL, 2008.
+* [TAG, Dynamic Programming, and the Perceptron for Efficient, Feature-rich Parsing](), Carreras et al., CoNLL, 2008.
+* [An Empirical Study of Semi-supervised Structured Conditional Models for Dependency Parsing](http://www.aclweb.org/anthology/D09-1058), Suzuki et al., EMNLP, 2009.
+* [Improving Dependency Parsing with Subtrees from Auto-Parsed Data](http://www.aclweb.org/anthology/D09-1060), Chen et al., EMNLP, 2009.
+* [Efficient Third-order Dependency Parsers](http://www.aclweb.org/anthology/P10-1001), Koo and Collins, ACL, 2010.
+* [Learning Condensed Feature Representations from Large Unsupervised Data Sets for Supervised Learning](http://www.aclweb.org/anthology/P11-2112), Suzuki et al., ACL, 2011.
+* [Transition-based Dependency Parsing with Rich Non-local Features](http://www.anthology.aclweb.org/P11-2033), Zhang and Nivre, ACL, 2011.
+* [A Dynamic Oracle for Arc-Eager Dependency Parsing](http://www.aclweb.org/anthology/C12-1059), Goldberg and Nivre, COLING, 2012.
+* [Semi-supervised Feature Transformation for Dependency Parsing](http://www.aclweb.org/anthology/D13-1129), Chen et al., EMNLP, 2013.
+* [Ambiguity-aware Ensemble Training for Semi-supervised Dependency Parsing](http://www.aclweb.org/anthology/P14-1043), Li et al., ACL, 2014.
+* [Punctuation Processing for Projective Dependency Parsing](https://aclweb.org/anthology/P14-2128), Ma et al., ACL, 2014.
+* [A Fast and Accurate Dependency Parser using Neural Networks](http://aclweb.org/anthology/D14-1082), Chen and Manning, EMNLP, 2014.
+* [A Non-Monotonic Arc-Eager Transition System for Dependency Parsing](http://anthology.aclweb.org/W13-3518), Honnibal et al., CoNLL, 2015.
+* [Combining Discrete and Continuous Features for Deterministic Transition-based Dependency Parsing](http://aclweb.org/anthology/D15-1153), Zhang and Zhang, EMNLP, 2015
+* [Transition-Based Dependency Parsing with Stack Long Short-Term Memory](http://aclweb.org/anthology/P15-1033), Dyer et al., ACL, 2015.
+* [Structured Training for Neural Network Transition-Based Parsing](http://aclweb.org/anthology/P15-1032), Weiss et al., ACL, 2015.
+* [An Effective Neural Network Model for Graph-based Dependency Parsing](http://aclweb.org/anthology/P15-1031), Pei et. al., ACL, 2015.
+* [A Neural Probabilistic Structured-Prediction Model for Transition-Based Dependency Parsing](http://aclweb.org/anthology/P15-1117), Zhou et al., ACL, 2015
+* [Semi-supervised Dependency Parsing using Bilexical Contextual Features from Auto-Parsed Data](http://aclweb.org/anthology/D15-1158), Kiperwasser and Goldberg, EMNLP, 2015.
 
 ## Sentiment Analysis
 
