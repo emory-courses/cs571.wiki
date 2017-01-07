@@ -20,6 +20,11 @@
 
 ## Supplementary
 
+* [Towards Robust Semantic Role Labeling](https://aclweb.org/anthology/J/J08/J08-2006.pdf), Pradhan et al., CL, 2008.
+* [Dependency-based Semantic Role Labeling of PropBank](http://www.aclweb.org/anthology/D08-1008), Johansson and Nugues, EMNLP, 2008.&dagger;
+* [A Discriminative Graph-Based Parser for the Abstract Meaning Representation](http://www.aclweb.org/anthology/P14-1134), Flanigan et al., ACL, 2014.
+* [A Transition-based Algorithm for AMR Parsing](http://www.aclweb.org/anthology/N15-1040), Wang et. al., NAACL, 2015.&dagger;
+* [Boosting Transition-based AMR Parsing with Refined Actions and Auxiliary Analyzers](http://www.anthology.aclweb.org/P/P15/P15-2141.pdf), Wang et al., ACL, 2015.
 * [PropBank](http://propbank.github.io).
 * [FrameNet](https://framenet.icsi.berkeley.edu).
 * [VerbNet](http://verbs.colorado.edu/verb-index/).
