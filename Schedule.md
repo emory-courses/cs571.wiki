@@ -19,8 +19,8 @@
 |03/08| Spring Break | | |
 |03/13| Proposal Presentations | | |
 |03/15| Proposal Presentations | | |
-|03/20| [Computational Grammars](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
-|03/22| [Computational Grammars](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | [hw6](Homework-6) |
+|03/20| [Computational Grammars](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Computational-Grammars) | |
+|03/22| [Computational Grammars](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Computational-Grammars) | [hw6](Homework-6) |
 |03/27| [Meaning Representations](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
 |03/29| [Meaning Representations](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | [hw7](Homework-7) | |
 |04/03| [Semantic Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
