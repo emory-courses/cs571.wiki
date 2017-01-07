@@ -23,10 +23,10 @@
 |03/22| [Computational Grammars](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Computational-Grammars) | [hw6](Homework-6) |
 |03/27| [Meaning Representations](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Meaning-Representations) | |
 |03/29| [Meaning Representations](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Meaning-Representations) | [hw7](Homework-7) | |
-|04/03| [Semantic Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
-|04/05| [Semantic Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | [hw8](Homework-8) |
-|04/10| [Question Answering](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
-|04/12| [Question Answering](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
+|04/03| [Semantic Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Semantic-Parsing) | |
+|04/05| [Semantic Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Semantic-Parsing) | [hw8](Homework-8) |
+|04/10| [Question Answering](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Question-Answering) | |
+|04/12| [Question Answering](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Question-Answering) | |
 |04/17| Project Presentations | | |
 |04/19| Project Presentations | | |
 |04/24| [Language Generation](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
