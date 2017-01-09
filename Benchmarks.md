@@ -156,12 +156,16 @@ The [Stanford Sentiment Treebank](http://nlp.stanford.edu/sentiment/treebank.htm
 | Kalchbrenner et al. (2014) | 48.5 | 86.8 |
 | Le and Mikolov (2014)      | 48.7 | 87.8 |
 | Shin et al. (2016)         | 48.8 | -    |
-| Yin and Schütze (2015)     | **49.6** | **89.4** |
+| Yin and Schütze (2015)     | 49.6 | **89.4** |
+| Irsoy and Cardie (2014)    | 49.8 | 86.6 |
+| Tai et al. (2015)          | **51.0** | 88.0 |
 
 * [Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](http://www.aclweb.org/anthology/D13-1170), Socher et al., ACL, 2013.
 * [Distributed Representations of Sentences and Documents](http://www.jmlr.org/proceedings/papers/v32/le14.pdf), Le and Mikolov, ICML, 2014.
 * [A Convolutional Neural Network for Modelling Sentences](http://www.aclweb.org/anthology/P14-1062), Kalchbrenner et al., ACL, 2014.
 * [Convolutional Neural Networks for Sentence Classification](http://www.aclweb.org/anthology/D14-1181), Kim, EMNLP, 2014.
+* [Deep Recursive Neural Networks for Compositionality in Language](https://papers.nips.cc/paper/5551-deep-recursive-neural-networks-for-compositionality-in-language.pdf), Irsoy and Cardie, NIPS, 2014.
+* [Improved Semantic Representations From Tree-Structured Long Short-Term Memory Networks](http://www.aclweb.org/anthology/P15-1150), Tai et al., ACL, 2015.
 * [Multichannel Variable-Size Convolution for Sentence Classification](http://www.aclweb.org/anthology/K15-1021), Yin and Schütze, CoNLL, 2015.
 * [Lexicon Integrated CNN Models with Attention for Sentiment Analysis](https://arxiv.org/abs/1610.06272), Shin et al., ArXiv, 2016.
 
