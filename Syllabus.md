@@ -6,7 +6,12 @@
 ## Instructor
 
 * [Jinho Choi](http://mathcs.emory.edu/~choi).
-* Office Hours: MW 2:30 - 4pm, MSC E414.
+* Office hours: MW 2:30 - 4pm, MSC E414.
+
+## Teaching Assistant
+
+* [Bonggun Shin](https://bgshin.wordpress.com).
+* Office hours: TBA.
 
 ## Grading
 
