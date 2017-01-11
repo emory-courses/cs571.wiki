@@ -1,7 +1,7 @@
 | Date | Topic | | Assigment |
 |:---:|---|---|---|
 |01/09| [Introduction](http://mathcs.emory.edu/~choi/courses/cs571/slides/introduction.pdf) | [ex](Getting-Started) | |
-|01/11| [Language Models](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Language-Models) | |
+|01/11| [Language Models](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Language-Models) | [hw0](Homework-0) |
 |01/16| Martin Luther King Day | |
 |01/18| [Vector Space Models](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Vector-Space-Models) | [hw1](Homework-1) |
 |01/23| [Distributional Semantics](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Distributional-Semantics) | |
