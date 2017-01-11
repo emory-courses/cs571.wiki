@@ -1,26 +1,15 @@
-## Development Environment
+## Google Cloud
 
-* [Java SE Development Kit](http://www.oracle.com/technetwork/java/javase/): 1.8.x or above.
-* [Apache Maven](http://maven.apache.org/index.html): 3.1.x or above.
-* [Git](http://git-scm.com/): 2.3.x or above.
-* [LaTex](http://www.latex-project.org/latex3.html).
+Here is the URL you will need to access in order to request a Google Cloud Platform coupon:
 
-## Quiz 0
+https://goo.gl/gcpedu/OULO9K
 
-* Create a [Github](http://github.com) account if you don't already have one.
-* Fork this repository by clicking the `Fork` button at the right-upper corner.
-* Import the forked repository to the IDE (e.g., [Eclipse](http://eclipse.org), [IntelliJ](https://www.jetbrains.com/idea/)) as a Java project on your local machine.
-* Compile the project with either a command line or your IDE.
-```
-mvn compile
-```
-* Run the [MavenTest](../blob/master/src/test/java/edu/emory/mathcs/nlp/bin/MavenTest.java).
-* Take the [screenshot](../blob/master/src/test/resources/edu/emory/mathcs/nlp/img/jinho_choi.png) showing the success of your unit test and rename it with your full name (e.g., `jinho_choi.png`).
-* Put the screenshot under your [img](../blob/master/src/test/resources/edu/emory/mathcs/nlp/img) folder.
-* Commit and push your change to your Github repository.
+* You will be asked for a name and email address, which needs to match the domain. A confirmation email will be sent to you with a coupon code. 
+* You can request a coupon from the URL and redeem it until:5/10/2017
+* Coupon valid through: 1/10/2018
+* You can only request ONE code per unique email address. 
 
-## Quiz 1
+## Create VM
 
-* Run [POSTest](../blob/master/src/test/java/edu/emory/mathcs/nlp/component/pos/POSTest.java) with several machine learning algorithms and hyper-parameters.
-* Use ambiguity classes as features and see how the accuracy improves.
-* Create a wiki page `Part-of-Speech Tagging Results` under your repository and report your findings.
+* 
+https://console.cloud.google.com
