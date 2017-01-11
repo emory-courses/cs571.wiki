@@ -14,7 +14,7 @@ Here is the URL you will need to access in order to request a Google Cloud Platf
 * Create an instance with your desired configuration.
 * Install `gcloud`: https://cloud.google.com/sdk/downloads.
 * Connect to your virtual machine via `ssh` by running the following command:
-
    ```
    gcloud compute ssh instance-name
    ```
+* Make sure to stop the virtual machine when it is not needed.
