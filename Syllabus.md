@@ -11,7 +11,7 @@
 ## Teaching Assistant
 
 * [Bonggun Shin](https://bgshin.wordpress.com).
-* Office hours: TBA.
+* Office hours: F 9:30 - 11:30am, Computer Lab.
 
 ## Grading
 
