@@ -15,7 +15,7 @@ Mikolov et al., NIPS, 2013.
 ## Supplementary
 
 * [Semi-Supervised Learning for Natural Language](http://cs.stanford.edu/~pliang/papers/meng-thesis.pdf), Liang, MIT, 2005.
-* [Word representations: A simple and general method for semi-supervised learning](), Turian et al., ACL, 2010.&dagger;
+* [Word representations: A simple and general method for semi-supervised learning](http://www.aclweb.org/anthology/P10-1040), Turian et al., ACL, 2010.&dagger;
 * [Linguistic Regularities in Sparse and Explicit Word Representations](https://aclweb.org/anthology/W/W14/W14-1618.pdf), Levy and Goldberg, CoNLL, 2014.&dagger;
 * [word2vec Explained: Deriving Mikolov et al.’s Negative-Sampling Word-Embedding Method](https://arxiv.org/abs/1402.3722), Goldberg and Levy, ArXiv, 2014.
 * [word2vec Parameter Learning Explained](https://arxiv.org/abs/1411.2738), Rong, ArXiv, 2014.
