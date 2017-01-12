@@ -6,6 +6,6 @@
 
 ## Supplementary
 
-* [Neural Architectures for Named Entity Recognition](), Lample et al., NAACL, 2016.&dagger;
+* [Neural Architectures for Named Entity Recognition](), Lample et al., NAACL, 2016.
 * [Doing Named Entity Recognition? Don't optimize for F1](http://nlpers.blogspot.com/2006/08/doing-named-entity-recognition-dont.html), Manning, NLP Blog, 2006.
 * [Benchmark](Benchmarks#named-entity-recognition).
