@@ -1,17 +1,17 @@
-| Date | Topic | | Assigment |
+| Date | Topic | Materials | Presenter |
 |:---:|---|---|---|
 |01/09| [Introduction](http://www.slideshare.net/jchoi7s/cs571-introduction) | [ex](Getting-Started) | |
-|01/11| [Language Models](http://www.slideshare.net/jchoi7s/cs517-language-models) | [ex](Language-Models) | [hw0](Homework-0) |
+|01/11| [Language Models](http://www.slideshare.net/jchoi7s/cs517-language-models) | [ex](Language-Models), [hw0](Homework-0) |
 |01/16| Martin Luther King Day | |
-|01/18| [Vector Space Models](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Vector-Space-Models) | [hw1](Homework-1) |
+|01/18| [Vector Space Models](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Vector-Space-Models), [hw1](Homework-1) | Lewis Wang |
 |01/23| [Distributional Semantics](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Distributional-Semantics) | |
-|01/25| [Distributional Semantics](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Distributional-Semantics) | [hw2](Homework-2) |
+|01/25| [Distributional Semantics](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Distributional-Semantics), [hw2](Homework-2) | |
 |01/30| [Gradient Descent](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Gradient-Descent)| |
-|02/01| [Document Classification](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Document-Classification)| [hw3](Homework-3) |
+|02/01| [Document Classification](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Document-Classification), [hw3](Homework-3) |  |
 |02/06| [Part-of-Speech Tagging](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Part-of-Speech-Tagging) | |
-|02/08| [Named Entity Recognition](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Named-Entity-Recognition) | [hw4](Homework-4) |
+|02/08| [Named Entity Recognition](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Named-Entity-Recognition), [hw4](Homework-4) | Zihao Wang |
 |02/13| [Dependency Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Dependency-Parsing) | |
-|02/15| [Dependency Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Dependency-Parsing) | [hw5](Homework-5) |
+|02/15| [Dependency Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Dependency-Parsing), [hw5](Homework-5) |  |
 |02/20| [Coreference Resolution](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Coreference-Resolution) | |
 |02/22| [Coreference Resolution](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Coreference-Resolution) | |
 |02/27| [Entity Linking](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Entity-Linking) | |
@@ -21,11 +21,11 @@
 |03/13| Proposal Presentations | | |
 |03/15| Proposal Presentations | | |
 |03/20| [Computational Grammars](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Computational-Grammars) | |
-|03/22| [Computational Grammars](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Computational-Grammars) | [hw6](Homework-6) |
+|03/22| [Computational Grammars](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Computational-Grammars), [hw6](Homework-6) |  |
 |03/27| [Meaning Representations](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Meaning-Representations) | |
-|03/29| [Meaning Representations](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Meaning-Representations) | [hw7](Homework-7) | |
+|03/29| [Meaning Representations](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Meaning-Representations), [hw7](Homework-7) |  | |
 |04/03| [Semantic Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Semantic-Parsing) | |
-|04/05| [Semantic Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Semantic-Parsing) | [hw8](Homework-8) |
+|04/05| [Semantic Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Semantic-Parsing), [hw8](Homework-8) |  |
 |04/10| [Question Answering](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Question-Answering) | |
 |04/12| [Question Answering](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Question-Answering) | |
 |04/17| Project Presentations | | |
