@@ -11,7 +11,7 @@
 * [Entity-Centric Coreference Resolution with Model Stacking](http://www.aclweb.org/anthology/P15-1136), Clark and Manning, ACL, 2015.
 * [Learning Anaphoricity and Antecedent Ranking Features for Coreference Resolution](http://www.aclweb.org/anthology/P15-1137), Wiseman et al., ACL, 2015.
 * [A Joint Framework for Coreference Resolution and Mention Head Detection](http://www.aclweb.org/anthology/K15-1002), Peng et al., CoNLL, 2015.
-* [Learning Global Features for Coreference Resolution](https://aclweb.org/anthology/N16-1114), Wiseman et al., NAACL, 2016.&dagger;
+* [Learning Global Features for Coreference Resolution](https://aclweb.org/anthology/N16-1114), Wiseman et al., NAACL, 2016.
 * [Improving Coreference Resolution by Learning Entity-Level Distributed Representations](https://www.aclweb.org/anthology/P16-1061.pdf), Clark and Manning, ACL, 2016.&dagger;
 
 ## Supplementary
