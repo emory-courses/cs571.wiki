@@ -14,7 +14,7 @@
 |02/15| [Dependency Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Dependency-Parsing), [hw5](Homework-5) |  |
 |02/20| [Coreference Resolution](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Coreference-Resolution) | Jayeol Chun |
 |02/22| [Coreference Resolution](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Coreference-Resolution) | |
-|02/27| [Entity Linking](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Entity-Linking) | |
+|02/27| [Entity Linking](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Entity-Linking) | Weiqian Yan |
 |03/01| Proposal Design | | |
 |03/06| Spring Break | | |
 |03/08| Spring Break | | |
