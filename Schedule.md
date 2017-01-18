@@ -3,7 +3,7 @@
 |01/09| [Introduction](http://www.slideshare.net/jchoi7s/cs571-introduction) | [ex](Getting-Started) | |
 |01/11| [Language Models](http://www.slideshare.net/jchoi7s/cs517-language-models) | [ex](Language-Models), [hw0](Homework-0) |
 |01/16| Martin Luther King Day | |
-|01/18| [Vector Space Models](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Vector-Space-Models), [hw1](Homework-1) | Lewis Wang |
+|01/18| [Vector Space Models](http://www.slideshare.net/jchoi7s/cs571-vector-space-models) | [ex](Vector-Space-Models), [hw1](Homework-1) | Lewis Wang |
 |01/23| [Distributional Semantics](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Distributional-Semantics) | |
 |01/25| [Distributional Semantics](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Distributional-Semantics), [hw2](Homework-2) | |
 |01/30| [Gradient Descent](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Gradient-Descent)| Kenong Su |
