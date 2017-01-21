@@ -12,7 +12,7 @@ document ::= <token>(<space><token>)*
 * Implement and run the k-means clustering algorithm on all documents using both bag-of-words and TF-IDF, where `k = 7`.
 * Experiment with different sets of randomly selected centroids. Measure the purity score of each trial.
 * Implement and experiment with the k-means++ clustering algorithm and compare its results to the ones achieved by the k-means clustering algorithm.
-* Write a report including your approach, results, and analysis.  Use the [ACL latex template](https://github.com/emory-courses/cs571/tree/master/latex/
+* Write a report including your approach, results, and analysis.  Use the [ACL latex template](https://github.com/emory-courses/cs571/tree/master/latex/).
 
 ## Submission
 
