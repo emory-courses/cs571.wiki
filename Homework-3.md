@@ -18,4 +18,4 @@ document ::= <token>(<space><token>)*
 
 ## Submission
 
-* Compress your code and report into `hw3.zip` and submit it to: TBA.
+* Compress your code and report into `hw3.zip` and submit it to: https://canvas.emory.edu/courses/29596/assignments/32552
