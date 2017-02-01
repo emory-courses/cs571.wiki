@@ -1,6 +1,6 @@
 ## Document Clustering
 
-* Download [`docs.trn.tsv`](https://github.com/emory-courses/cs571/blob/master/homework/hw1/docs.trn.tsv):
+* Download [`docs.trn.tsv`](https://github.com/emory-courses/cs571/blob/master/homework/hw1/docs.trn.tsv).
 * Each line in the file represents a document, where the format is as follows:
 
    ```
