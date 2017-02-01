@@ -1,6 +1,6 @@
 ## Sentiment Analysis
 
-Your task is to develop a statistical model that takes a document and classifies it into one of 7 labels.
+Your task is to develop a statistical model that takes a document and classifies it into one of the 5 sentiments: 0 - very negative, 1 - negative, 2 - neutral, 3 - positive, 4 - very positive.
 
 * Download [`sst.trn.tsv`](https://github.com/emory-courses/cs571/blob/master/homework/hw3/sst.trn.tsv), [`sst.dev.tsv`](https://github.com/emory-courses/cs571/blob/master/homework/hw3/sst.dev.tsv), and [`sst.tst.tsv`](https://github.com/emory-courses/cs571/blob/master/homework/hw3/sst.tst.tsv).
 * Each line in the file represents a document, where the format is as follows:
