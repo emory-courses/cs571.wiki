@@ -1,4 +1,4 @@
-## Document Classification
+## Sentiment Analysis
 
 Your task is to develop a statistical model that takes a document and classifies it into one of 7 labels.
 
