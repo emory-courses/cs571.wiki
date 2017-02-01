@@ -13,7 +13,7 @@ document ::= <token>(<space><token>)*
 * Convert each document into a vector with your favorite method.
 * Implement the [perceptron](https://en.wikipedia.org/wiki/Perceptron) and train statistical models using different learning rates. Use the [training set](https://github.com/emory-courses/cs571/blob/master/homework/hw3/sst.trn.tsv) for training and the [development set](https://github.com/emory-courses/cs571/blob/master/homework/hw3/sst.dev.tsv) for validation.
 * Run the most optimized model on the [evaluation set](https://github.com/emory-courses/cs571/blob/master/homework/hw3/sst.tst.tsv) and print the predicted output.  Save the output to `hw3.out` where each line represents the predicted label for each document.
-* Improve your model using different learning algorithms or lexicons if you can. Every submission will be ranked, which will be reflected to your grade.
+* Improve your model using different learning algorithms or lexicons if you can. Every submission will be ranked and the ranking score will be reflected to your grade.
 * Write a report describing your approach, results, and analysis.  Use the [ACL latex template](https://github.com/emory-courses/cs571/tree/master/latex/).
 
 ## Submission
