@@ -7,7 +7,7 @@
 |01/23| [Distributional Semantics](http://www.slideshare.net/jchoi7s/cs571-distributional-semantics) | [ex](Distributional-Semantics) | |
 |01/25| [Distributional Semantics](http://www.slideshare.net/jchoi7s/cs571-distributional-semantics) | [ex](Distributional-Semantics), [hw2](Homework-2) | |
 |01/30| [Gradient Descent](http://www.slideshare.net/jchoi7s/cs571-gradient-descent) | [ex](Gradient-Descent)| Kenong Su |
-|02/01| [Document Classification](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Document-Classification), [hw3](Homework-3) | Lindsay Hexter |
+|02/01| [Sentiment Analysis](http://www.slideshare.net/jchoi7s/cs571-sentiment-analysis) | [ex](Document-Classification), [hw3](Homework-3) | Lindsay Hexter |
 |02/06| [Part-of-Speech Tagging](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Part-of-Speech-Tagging) | Catherine Xiao |
 |02/08| [Named Entity Recognition](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Named-Entity-Recognition), [hw4](Homework-4) | Zihao Wang |
 |02/13| [Dependency Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Dependency-Parsing) | Kaixin Ma |
