@@ -30,5 +30,5 @@
 |04/12| [Question Answering](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Question-Answering) | Sapoonjoti DuttaDuwarah |
 |04/17| Project Presentations | | |
 |04/19| Project Presentations | | |
-|04/24| [Language Generation](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | |
+|04/24| [Language Generation](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex]() | Ali Ahmadvand |
 |05/02| Project Report | | |
