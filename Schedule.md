@@ -10,8 +10,8 @@
 |02/01| [Sentiment Analysis](http://www.slideshare.net/jchoi7s/cs571-sentiment-analysis) | [ex](Document-Classification), [hw3](Homework-3) | Lindsay Hexter |
 |02/06| [Part-of-Speech Tagging](http://www.slideshare.net/jchoi7s/cs571-part-ofspeech-tagging) | [ex](Part-of-Speech-Tagging) | Catherine Xiao |
 |02/08| [Named Entity Recognition](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Named-Entity-Recognition),  | Zihao Wang |
-|02/13| [Dependency Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Dependency-Parsing), [hw4](Homework-4) | Kaixin Ma | 
-|02/15| [Dependency Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Dependency-Parsing) |  |
+|02/13| [Dependency Parsing](https://www.slideshare.net/jchoi7s/cs571-dependency-parsing) | [ex](Dependency-Parsing), [hw4](Homework-4) | Kaixin Ma | 
+|02/15| [Dependency Parsing](https://www.slideshare.net/jchoi7s/cs571-dependency-parsing) | [ex](Dependency-Parsing) |  |
 |02/20| [Coreference Resolution](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Coreference-Resolution) | Jayeol Chun |
 |02/22| [Coreference Resolution](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Coreference-Resolution), [hw5](Homework-5) | Gary Lai |
 |02/27| [Entity Linking](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Entity-Linking) | Weiqian Yan |
