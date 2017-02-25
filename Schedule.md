@@ -12,8 +12,8 @@
 |02/08| [Named Entity Recognition](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Named-Entity-Recognition), [hw4](Homework-4)  | Zihao Wang |
 |02/13| [Dependency Parsing](https://www.slideshare.net/jchoi7s/cs571-dependency-parsing) | [ex](Dependency-Parsing) | Kaixin Ma | 
 |02/15| [Dependency Parsing](https://www.slideshare.net/jchoi7s/cs571-dependency-parsing) | [ex](Dependency-Parsing) |  |
-|02/20| [Coreference Resolution](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Coreference-Resolution) | Jayeol Chun |
-|02/22| [Coreference Resolution](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Coreference-Resolution) | Gary Lai |
+|02/20| [Coreference Resolution](https://www.slideshare.net/jchoi7s/cs571-coreference-resolution) | [ex](Coreference-Resolution) | Jayeol Chun |
+|02/22| [Coreference Resolution](https://www.slideshare.net/jchoi7s/cs571-coreference-resolution) | [ex](Coreference-Resolution) | Gary Lai |
 |02/27| [Entity Linking](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Entity-Linking), [hw5](Homework-5) | Weiqian Yan |
 |03/01| Proposal Design | | |
 |03/06| Spring Break | | |
