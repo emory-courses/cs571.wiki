@@ -4,7 +4,7 @@
 * Jayeol Chun - Construction of Universal Dependency Treebanks in Korean
 * Lindsay Hexter, Tarrek Shaban - Analysis of the Presidential Election in Social Media
 * Gary Lai, Lewis Wang - Automatic Identification of Topics and Characters in Emails
-* Chi Le - Transfer Learning for Document Classification
+* Chi Le - Domain-Adversarial Neural Networks for Document Classification
 * Ethan Zhou - Character Identification on TV Show Transcripts
 
 ## Topics Known
