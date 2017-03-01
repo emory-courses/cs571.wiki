@@ -6,20 +6,15 @@
 * Gary Lai, Lewis Wang - Automatic Identification of Topics and Characters in Emails
 * Chi Le - Domain-Adversarial Neural Networks for Document Classification
 * Ethan Zhou - Character Identification on TV Show Transcripts
-
-## Topics Known
-
-* Jose Coves - sequence classification
-* Sapoonjyoti DuttaDuwarah - dependency parsing
-* Payam Karisani, Kanchan Khurad - sentiment analysis
-* Kaixin Ma, Catherine Xiao - Question Answering from Descriptive to Conversational Languages 
+* Jose Coves - Comparative Analysis between Distributional Semantics Techniques
+* Sapoonjyoti DuttaDuwarah - Document Classification on Radiology Reports
+* Payam Karisani, Mani Sotoodeh - Sentiment Analysis
+* Kaixin Ma, Catherine Xiao - Speaker Identification on Multi-party Dialogue
+* Zihao Wang, Kenong Su - Neural Network with Attention for Paragraph Summarization
+* Kanchan Khurad, Weiqian Yan - Wikification
 
 ## Topics Unknown
 
 * Liquan Bai (audit)
 * Jiahao Li
 * Qiyang Li (pass/fail)
-* Mani Sotoodeh
-* Kenong Su
-* Zihao Wang
-* Weiqian Yan
