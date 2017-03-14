@@ -4,8 +4,8 @@
 * Each line in the file represents a document, where the format is as follows:
 
    ```
-line ::= <label><tab><document>
-document ::= <token>(<space><token>)*
+   line ::= <label><tab><document>
+   document ::= <token>(<space><token>)*
    ```
 
 * Create a vector for each document using bag-of-words and TF-IDF. A sample python code for the vector creation can be found here: [`hw1.py`](https://github.com/emory-courses/cs571/blob/master/homework/hw1/hw1.py).
