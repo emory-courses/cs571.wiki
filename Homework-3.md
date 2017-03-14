@@ -6,8 +6,8 @@ Your task is to develop a statistical model that takes a document and classifies
 * Each line in the file represents a document, where the format is as follows:
 
    ```
-line ::= <label><tab><document>
-document ::= <token>(<space><token>)*
+  line ::= <label><tab><document>
+  document ::= <token>(<space><token>)*
    ```
 
 * Convert each document into a vector with your favorite method.
