@@ -43,7 +43,7 @@
 * Jayeol Chun - Construction of Universal Dependency Treebanks in Korean
 * Chi Le - Domain-Adversarial Neural Networks for Document Classification
 * Jose Coves - Comparative Analysis between Distributional Semantics Techniques
-* Sapoonjyoti DuttaDuwarah - Document Classification on Radiology Reports
+* Sapoon Dutta - Document Classification on Radiology Reports
 * Kanchan Khurad, Weiqian Yan - Wikification
 
 ## Topics Unknown
