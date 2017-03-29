@@ -20,12 +20,12 @@
 |03/08| Spring Break | | |
 |03/13| [Proposal Presentations](Proposal-Presentations) | | |
 |03/15| [Proposal Presentations](Proposal-Presentations) | | |
-|03/20| [Computational Grammars](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Computational-Grammars) | Mani Sotoodeh |
-|03/22| [Computational Grammars](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Computational-Grammars), [hw6](Homework-6) |  |
-|03/27| [Meaning Representations](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Meaning-Representations) | Kanchan Khurad |
-|03/29| [Meaning Representations](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Meaning-Representations), [hw7](Homework-7) | Chi Le |
-|04/03| [Semantic Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Semantic-Parsing) | |
-|04/05| [Semantic Parsing](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Semantic-Parsing), [hw8](Homework-8) |  |
+|03/20| [Phrase Structure Grammar](https://www.slideshare.net/jchoi7s/cs571-phrase-structure-grammar) | [ex](Computational-Grammars) |  |
+|03/22| [Tree Adjoining Grammar](https://www.slideshare.net/jchoi7s/cs571-tree-adjoining-grammar) | [ex](Computational-Grammars) | Mani Sotoodeh |
+|03/27| [Guest Talk](http://www.mathcs.emory.edu/seminar-flyers/seminar-01127.pdf) | |  |
+|03/29| [Combinatory Categorial Grammar](https://www.slideshare.net/jchoi7s/cs571-combinatory-categorial-grammar) | [ex](Meaning-Representations), [hw6](Homework-6) | Kanchan Khurad |
+|04/03| [Meaning Representations](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Meaning-Representations) | Chi Le |
+|04/05| [Meaning Representations](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Meaning-Representations), [hw7](Homework-7) | |  |
 |04/10| [Question Answering](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Question-Answering) | Payam Karisani |
 |04/12| [Question Answering](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Question-Answering) | Sapoonjoti DuttaDuwarah |
 |04/17| Project Presentations | | |
