@@ -25,7 +25,7 @@
 |03/27| [Guest Talk](http://www.mathcs.emory.edu/seminar-flyers/seminar-01127.pdf) | |  |
 |03/29| [Combinatory Categorial Grammar](https://www.slideshare.net/jchoi7s/cs571-combinatory-categorial-grammar) | [ex](Meaning-Representations), [hw6](Homework-6) | Kanchan Khurad |
 |04/03| [Meaning Representations](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Meaning-Representations) | Chi Le |
-|04/05| [Meaning Representations](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Meaning-Representations), [hw7](Homework-7) | |  |
+|04/05| [Meaning Representations](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Meaning-Representations) | |  |
 |04/10| [Question Answering](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Question-Answering) | Payam Karisani |
 |04/12| [Question Answering](http://mathcs.emory.edu/~choi/courses/cs571/slides/) | [ex](Question-Answering) | Sapoonjoti DuttaDuwarah |
 |04/17| Project Presentations | | |
