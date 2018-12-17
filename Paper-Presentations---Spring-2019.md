@@ -1,9 +1,22 @@
-### 01/23
-* [A Neural Probabilistic Language Model](https://papers.nips.cc/paper/1839-a-neural-probabilistic-language-model.pdf), Bengio et al., NIPS, 2000.
-* [Regularizing and Optimizing LSTM Language Models](https://openreview.net/pdf?id=SyyGPP0TZ), Merity et al., ICLR, 2018.
-### 01/28
-### 01/30
-### 02/04
+### Language Modeling (01/23)
+
+* [Class-based N-gram Models of Natural Language](http://aclweb.org/anthology/J92-4003), Brown et al., CL, 1992.
+* [GloVe: Global Vectors for Word Representation](https://www.aclweb.org/anthology/D14-1162), Pennington et al., EMNLP, 2014.
+
+### Distributional Semantics (01/28)
+
+* [A Neural Probabilistic Language Model](https://papers.nips.cc/paper/1839-a-neural-probabilistic-language-model), Bengio et al., NIPS, 2000.
+* [A Unified Architecture for Natural Language Processing: Deep Neural Networks with Multitask Learning](http://icml2008.cs.helsinki.fi/papers/391.pdf), Collobert and Weston, ICML, 2008.
+
+### Distributional Semantics (01/30)
+
+
+
+### Distributional Semantics (02/04)
+
+* [Deep Contextualized Word Representations](https://aclweb.org/anthology/N18-1202), Peters et al., NAACL, 2018.
+* [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805), Devlin et al., arXiv, 2018.
+
 ### 02/06
 ### 02/11
 ### 02/13
