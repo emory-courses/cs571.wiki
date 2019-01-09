@@ -1,7 +1,9 @@
+## Spring 2019
+
 ### Language Modeling (01/23)
 
-* [Class-based N-gram Models of Natural Language](http://aclweb.org/anthology/J92-4003), Brown et al., CL, 1992.
-* [GloVe: Global Vectors for Word Representation](https://www.aclweb.org/anthology/D14-1162), Pennington et al., EMNLP, 2014.
+* [Class-based N-gram Models of Natural Language](http://aclweb.org/anthology/J92-4003), Brown et al., CL, 1992. - **TBA**
+* [GloVe: Global Vectors for Word Representation](https://www.aclweb.org/anthology/D14-1162), Pennington et al., EMNLP, 2014. - **TBA**
 
 ### Distributional Semantics (01/28)
 
