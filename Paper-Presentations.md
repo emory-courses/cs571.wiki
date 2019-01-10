@@ -79,6 +79,10 @@
 * [End-to-end Learning of Semantic Role Labeling Using Recurrent Neural Networks](http://aclweb.org/anthology/P15-1109), Zhou and Xu, ACL, 2015. - TBA
 * [Deep Semantic Role Labeling: What Works and What’s Next](http://aclweb.org/anthology/P17-1044), He et al., ACL, 2017. - TBA
 
+### 03/27
+
+* [AMR Parsing as Graph Prediction with Latent Alignment](http://aclweb.org/anthology/P18-1037), Lyu and Titov, ACL, 2018.
+* [Better Transition-Based AMR Parsing with a Refined Search Space](http://aclweb.org/anthology/D18-1198), Guo and Lu, EMNLP, 2018.
 
 ## Entity Resolution
 
