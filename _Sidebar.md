@@ -1,6 +1,6 @@
 #### CS571: Natural Language Processing
-* [Syllabus](../blob/master/syllabus/syllabus_2019s.md).
-* [Schedule](../blob/master/schedule/schedule_2019s.md).
+* [Syllabus](../blob/master/materials/syllabus.md).
+* [Schedule](../blob/master/materials/schedule.md).
 
 ### Instructor ###
 * [Jinho D. Choi](http://cs.emory.edu/~choi)
