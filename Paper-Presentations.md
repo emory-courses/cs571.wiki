@@ -12,17 +12,17 @@
 
 ### 01/28
 
-* [GloVe: Global Vectors for Word Representation](https://www.aclweb.org/anthology/D14-1162), Pennington et al., EMNLP, 2014. - TBA
+* [A Neural Probabilistic Language Model](https://papers.nips.cc/paper/1839-a-neural-probabilistic-language-model.pdf), Bengio et al., NIPS, 2000. - TBA
 * [A Unified Architecture for Natural Language Processing: Deep Neural Networks with Multitask Learning](http://icml2008.cs.helsinki.fi/papers/391.pdf), Collobert and Weston, ICML, 2008. - TBA
 
 ### 01/30
 
-* [A Neural Probabilistic Language Model](https://papers.nips.cc/paper/1839-a-neural-probabilistic-language-model), Bengio et al., NIPS, 2000. - TBA
+* [GloVe: Global Vectors for Word Representation](https://www.aclweb.org/anthology/D14-1162), Pennington et al., EMNLP, 2014. - TBA
+* [Efficient Non-parametric Estimation of Multiple Embeddings per Word in Vector Space](https://aclweb.org/anthology/D14-1113), Neelakantan et al., EMNLP, 2014. - TBA
+
+### 01/28
+
 * [Regularizing and Optimizing LSTM Language Models](https://openreview.net/pdf?id=SyyGPP0TZ), Merity et al., ICLR, 2018. - TBA
-
-### 02/04
-
-* [Deep Contextualized Word Representations](https://aclweb.org/anthology/N18-1202), Peters et al., NAACL, 2018. - TBA
 * [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805), Devlin et al., arXiv, 2018. - TBA
 
 
@@ -61,15 +61,12 @@
 * [Semi-supervised Sequence Tagging with Bidirectional Language Models](http://www.aclweb.org/anthology/P17-1161), Peters et al., ACL, 2017. - TBA
 * [Contextual String Embeddings for Sequence Labeling](http://aclweb.org/anthology/C18-1139), Akbik et al., COLING, 2018. - TBA
 
-### 02/27
-### 03/04
-### 03/06
-### 03/25
-### 03/27
-### 04/01
-### 04/03
-### 04/08
-### 04/10
-### 04/15
-### 04/17
-### 04/29
+
+## Structure Parsing
+
+
+## Entity Resolution
+
+
+## Machine Comprehension
+
