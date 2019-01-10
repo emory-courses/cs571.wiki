@@ -70,3 +70,19 @@
 
 ## Machine Comprehension
 
+### 04/08
+
+* R-NET: [Gated Self-Matching Networks for Reading Comprehension and Question Answering](http://www.aclweb.org/anthology/P17-1018), Wang et al., ACL, 2017. - TBA
+* SLQA: [Multi-Granularity Hierarchical Attention Fusion Networks for Reading Comprehension and Question Answering](http://aclweb.org/anthology/P18-1158), Wang et al., ACL, 2018. - TBA
+* [QANet: Combining Local Convolution with Global Self-Attention for Reading Comprehension](https://arxiv.org/abs/1804.09541), Yu et al., ICLR, 2018. - TBA
+
+### 04/10
+
+* [A Thorough Examination of the CNN/Daily Mail Reading Comprehension Task](https://www.aclweb.org/anthology/P16-1223), Chen et al., ACL, 2016. - TBA
+* [Attention-over-Attention Neural Networks for Reading Comprehension](http://aclweb.org/anthology/P17-1055), Cui et al., ACL, 2017. - TBA
+* [Gated-Attention Readers for Text Comprehension](http://aclweb.org/anthology/P17-1168), Dhingra et al., ACL, 2017.*
+
+### 04/15
+
+* SAN: [Stochastic Answer Networks for Machine Reading Comprehension](http://aclweb.org/anthology/P18-1157), Liu et al., ACL, 2018. - TBA
+* [Attention-Guided Answer Distillation for Machine Reading Comprehension](http://aclweb.org/anthology/D18-1232), Hu et al., EMNLP, 2018. - TBA
