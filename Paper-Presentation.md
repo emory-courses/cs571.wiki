@@ -1,5 +1,7 @@
 # Spring 2019
 
+Submit your presentation slides as well as review report to: https://github.com/emory-courses/cs571/wiki/Paper-Presentation
+
 ## Language Modeling
 
 ### 01/23
