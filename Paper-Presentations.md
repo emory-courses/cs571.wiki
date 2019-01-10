@@ -7,6 +7,7 @@
 * [Class-based N-gram Models of Natural Language](http://aclweb.org/anthology/J92-4003), Brown et al., CL, 1992. - TBA
 * [Latent Dirichlet Allocation](http://jmlr.csail.mit.edu/papers/v3/blei03a.html), Blei et al., JMLR, 2003. - TBA
 
+
 ## Distributional Semantics
 
 ### 01/28
@@ -24,15 +25,27 @@
 * [Deep Contextualized Word Representations](https://aclweb.org/anthology/N18-1202), Peters et al., NAACL, 2018. - TBA
 * [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805), Devlin et al., arXiv, 2018. - TBA
 
-## Document Classification
+
+## Text Classification
 
 ### 02/06
 
+* [Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](http://aclweb.org/anthology/D13-1170), Socher et al., EMNLP, 2013. - TBA
+* [Improved Semantic Representations From Tree-Structured Long Short-Term Memory Networks](https://www.aclweb.org/anthology/P15-1150), Tai et al., ACL, 2015. - TBA
 
 ### 02/11
 
+* [Very Deep Convolutional Networks for Text Classification](http://www.aclweb.org/anthology/E17-1104), Conneau et al., EACL, 2017. - TBA
+* [A Helping Hand: Transfer Learning for Deep Sentiment Analysis](http://aclweb.org/anthology/P18-1235), Dong et al., ACL, 2018. - TBA
 
 ### 02/13
+
+* [Linguistically Regularized LSTM for Sentiment Classification](http://www.aclweb.org/anthology/P17-1154), Qian et al., ACL, 2017. - TBA
+* [A Hierarchical Neural Attention-based Text Classifier](http://aclweb.org/anthology/D18-1094), Sinha et al., EMNLP, 2018. - TBA
+
+
+## Sequence Tagging
+
 
 
 ### 02/18
