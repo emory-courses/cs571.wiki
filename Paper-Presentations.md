@@ -86,6 +86,15 @@
 
 ## Entity Resolution
 
+### 04/01
+
+* [Learning Global Features for Coreference Resolution](https://aclweb.org/anthology/N16-1114), Wiseman et al., NAACL, 2016. - TBA
+* [Improving Coreference Resolution by Learning Entity-Level Distributed Representations](http://www.aclweb.org/anthology/P16-1061), Clark and Manning, ACL, 2016. - TBA
+
+### 04/03
+
+* [End-to-end Neural Coreference Resolution](https://www.aclweb.org/anthology/D17-1018), Lee et al., EMNLP, 2017. - TBA
+* [They Exist! Introducing Plural Mentions to Coreference Resolution and Entity Linking](http://aclweb.org/anthology/C18-1003), Zhou and Choi, COLING, 2018. - TBA
 
 ## Machine Comprehension
 
