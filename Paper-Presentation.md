@@ -73,7 +73,7 @@ Submit your presentation slides and review report: https://canvas.emory.edu/cour
 
 ### 03/04
 
-* [Structured Training for Neural Network Transition-Based Parsing](http://aclweb.org/anthology/P15-1032), Weiss et al., ACL, 2015. - TBA
+* [Structured Training for Neural Network Transition-Based Parsing](http://aclweb.org/anthology/P15-1032), Weiss et al., ACL, 2015. - Yunsong Liu
 * [Deep Biaffine Attention for Neural Dependency Parsing](https://arxiv.org/abs/1611.01734), Dozat and Manning, ICLR, 2017. - Han He
 
 ### 03/06
