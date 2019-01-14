@@ -56,7 +56,7 @@ Submit your presentation slides and review report: https://canvas.emory.edu/cour
 ### 02/20
 
 * [Named Entity Recognition with Bidirectional LSTM-CNNs](https://www.aclweb.org/anthology/Q16-1026), Chiu & Nichols, TACL, 2016. - Jing Zhang
-* [Transfer Learning for Sequence Tagging with Hierarchical Recurrent Networks](https://arxiv.org/abs/1703.06345), Yang et al., ICLR, 2017. - TBA
+* [Transfer Learning for Sequence Tagging with Hierarchical Recurrent Networks](https://arxiv.org/abs/1703.06345), Yang et al., ICLR, 2017. - Zhexiong Liu
 
 ### 02/25
 
