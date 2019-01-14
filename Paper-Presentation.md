@@ -19,7 +19,7 @@ Submit your presentation slides and review report: https://canvas.emory.edu/cour
 
 ### 01/30
 
-* [GloVe: Global Vectors for Word Representation](https://www.aclweb.org/anthology/D14-1162), Pennington et al., EMNLP, 2014. - TBA
+* [GloVe: Global Vectors for Word Representation](https://www.aclweb.org/anthology/D14-1162), Pennington et al., EMNLP, 2014. - Zelalem
 * [Efficient Non-parametric Estimation of Multiple Embeddings per Word in Vector Space](https://aclweb.org/anthology/D14-1113), Neelakantan et al., EMNLP, 2014. - TBA
 
 ### 01/28
