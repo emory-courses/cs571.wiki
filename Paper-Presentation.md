@@ -95,7 +95,7 @@ Submit your presentation slides and review report: https://canvas.emory.edu/cour
 
 ### 04/03
 
-* [End-to-end Neural Coreference Resolution](https://www.aclweb.org/anthology/D17-1018), Lee et al., EMNLP, 2017. - TBA
+* [End-to-end Neural Coreference Resolution](https://www.aclweb.org/anthology/D17-1018), Lee et al., EMNLP, 2017. - Liyan Xu
 * [They Exist! Introducing Plural Mentions to Coreference Resolution and Entity Linking](http://aclweb.org/anthology/C18-1003), Zhou and Choi, COLING, 2018. - TBA
 
 ## Machine Comprehension
