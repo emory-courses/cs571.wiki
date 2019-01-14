@@ -14,7 +14,7 @@ Submit your presentation slides and review report: https://canvas.emory.edu/cour
 
 ### 01/28
 
-* [A Neural Probabilistic Language Model](https://papers.nips.cc/paper/1839-a-neural-probabilistic-language-model.pdf), Bengio et al., NIPS, 2000. - TBA
+* [A Neural Probabilistic Language Model](https://papers.nips.cc/paper/1839-a-neural-probabilistic-language-model.pdf), Bengio et al., NIPS, 2000. - Weijian Li
 * [A Unified Architecture for Natural Language Processing: Deep Neural Networks with Multitask Learning](http://icml2008.cs.helsinki.fi/papers/391.pdf), Collobert and Weston, ICML, 2008. - TBA
 
 ### 01/30
