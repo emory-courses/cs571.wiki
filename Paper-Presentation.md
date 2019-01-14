@@ -104,7 +104,7 @@ Submit your presentation slides and review report: https://canvas.emory.edu/cour
 
 * R-NET: [Gated Self-Matching Networks for Reading Comprehension and Question Answering](http://www.aclweb.org/anthology/P17-1018), Wang et al., ACL, 2017. - TBA
 * SLQA: [Multi-Granularity Hierarchical Attention Fusion Networks for Reading Comprehension and Question Answering](http://aclweb.org/anthology/P18-1158), Wang et al., ACL, 2018. - TBA
-* [QANet: Combining Local Convolution with Global Self-Attention for Reading Comprehension](https://arxiv.org/abs/1804.09541), Yu et al., ICLR, 2018. - TBA
+* [QANet: Combining Local Convolution with Global Self-Attention for Reading Comprehension](https://arxiv.org/abs/1804.09541), Yu et al., ICLR, 2018. - Zhengzhe Yang
 
 ### 04/10
 
