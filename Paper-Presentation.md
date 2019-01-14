@@ -32,7 +32,7 @@ Submit your presentation slides and review report: https://canvas.emory.edu/cour
 
 ### 02/06
 
-* [Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](http://aclweb.org/anthology/D13-1170), Socher et al., EMNLP, 2013. - TBA
+* [Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](http://aclweb.org/anthology/D13-1170), Socher et al., EMNLP, 2013. - Hao Liu
 * [Improved Semantic Representations From Tree-Structured Long Short-Term Memory Networks](https://www.aclweb.org/anthology/P15-1150), Tai et al., ACL, 2015. - TBA
 
 ### 02/11
