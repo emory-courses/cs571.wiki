@@ -38,7 +38,7 @@ Submit your presentation slides and review report: https://canvas.emory.edu/cour
 ### 02/11
 
 * [Very Deep Convolutional Networks for Text Classification](http://www.aclweb.org/anthology/E17-1104), Conneau et al., EACL, 2017. - Harshita Sahijwani
-* [A Helping Hand: Transfer Learning for Deep Sentiment Analysis](http://aclweb.org/anthology/P18-1235), Dong et al., ACL, 2018. - TBA
+* [A Helping Hand: Transfer Learning for Deep Sentiment Analysis](http://aclweb.org/anthology/P18-1235), Dong et al., ACL, 2018. - Zexin Liao
 
 ### 02/13
 
