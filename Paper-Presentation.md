@@ -43,7 +43,7 @@ Submit your presentation slides and review report: https://canvas.emory.edu/cour
 ### 02/13
 
 * [Linguistically Regularized LSTM for Sentiment Classification](http://www.aclweb.org/anthology/P17-1154), Qian et al., ACL, 2017. - Chen Lin
-* [A Hierarchical Neural Attention-based Text Classifier](http://aclweb.org/anthology/D18-1094), Sinha et al., EMNLP, 2018. - TBA
+* [A Hierarchical Neural Attention-based Text Classifier](http://aclweb.org/anthology/D18-1094), Sinha et al., EMNLP, 2018. - Jianqiao Liu
 
 
 ## Sequence Tagging
@@ -103,7 +103,7 @@ Submit your presentation slides and review report: https://canvas.emory.edu/cour
 ### 04/08
 
 * R-NET: [Gated Self-Matching Networks for Reading Comprehension and Question Answering](http://www.aclweb.org/anthology/P17-1018), Wang et al., ACL, 2017. - TBA
-* SLQA: [Multi-Granularity Hierarchical Attention Fusion Networks for Reading Comprehension and Question Answering](http://aclweb.org/anthology/P18-1158), Wang et al., ACL, 2018. - Jianqiao Liu
+* SLQA: [Multi-Granularity Hierarchical Attention Fusion Networks for Reading Comprehension and Question Answering](http://aclweb.org/anthology/P18-1158), Wang et al., ACL, 2018. - TBA
 * [QANet: Combining Local Convolution with Global Self-Attention for Reading Comprehension](https://arxiv.org/abs/1804.09541), Yu et al., ICLR, 2018. - Zhengzhe Yang
 
 ### 04/10
