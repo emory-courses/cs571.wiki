@@ -68,8 +68,8 @@ Submit your presentation slides and review report: https://canvas.emory.edu/cour
 
 ### 02/27
 
-* [What's Going On in Neural Constituency Parsers? An Analysis](http://aclweb.org/anthology/N18-1091), Gaddy et al., NAACL, 2018. - TBA
-* [Straight to the Tree: Constituency Parsing with Neural Syntactic Distance](http://aclweb.org/anthology/P18-1108), Shen et al., 2018. - TBA
+* [What's Going On in Neural Constituency Parsers? An Analysis](http://aclweb.org/anthology/N18-1091), Gaddy et al., NAACL, 2018. - Yicheng (Jason) Wang
+* [Straight to the Tree: Constituency Parsing with Neural Syntactic Distance](http://aclweb.org/anthology/P18-1108), Shen et al., 2018. - Sihan Yue
 
 ### 03/04
 
