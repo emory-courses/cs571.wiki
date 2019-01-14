@@ -24,7 +24,7 @@ Submit your presentation slides and review report: https://canvas.emory.edu/cour
 
 ### 01/28
 
-* [Regularizing and Optimizing LSTM Language Models](https://openreview.net/pdf?id=SyyGPP0TZ), Merity et al., ICLR, 2018. - TBA
+* [Regularizing and Optimizing LSTM Language Models](https://openreview.net/pdf?id=SyyGPP0TZ), Merity et al., ICLR, 2018. - Xinyao Qian
 * [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805), Devlin et al., arXiv, 2018. - Changmao Li
 
 
