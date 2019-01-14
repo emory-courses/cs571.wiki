@@ -108,7 +108,7 @@ Submit your presentation slides and review report: https://canvas.emory.edu/cour
 
 ### 04/10
 
-* [A Thorough Examination of the CNN/Daily Mail Reading Comprehension Task](https://www.aclweb.org/anthology/P16-1223), Chen et al., ACL, 2016. - TBA
+* [A Thorough Examination of the CNN/Daily Mail Reading Comprehension Task](https://www.aclweb.org/anthology/P16-1223), Chen et al., ACL, 2016. - Sarah Fillwock
 * [Attention-over-Attention Neural Networks for Reading Comprehension](http://aclweb.org/anthology/P17-1055), Cui et al., ACL, 2017. - TBA
 * [Gated-Attention Readers for Text Comprehension](http://aclweb.org/anthology/P17-1168), Dhingra et al., ACL, 2017.*
 
