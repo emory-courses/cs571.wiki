@@ -61,7 +61,7 @@ Submit your presentation slides and review report: https://canvas.emory.edu/cour
 ### 02/25
 
 * [Semi-supervised Sequence Tagging with Bidirectional Language Models](http://www.aclweb.org/anthology/P17-1161), Peters et al., ACL, 2017. - Shaojun Yu
-* [Contextual String Embeddings for Sequence Labeling](http://aclweb.org/anthology/C18-1139), Akbik et al., COLING, 2018. - TBA
+* [Contextual String Embeddings for Sequence Labeling](http://aclweb.org/anthology/C18-1139), Akbik et al., COLING, 2018. - Wenji Yang
 
 
 ## Structure Parsing
