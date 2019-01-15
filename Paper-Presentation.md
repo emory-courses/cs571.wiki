@@ -78,7 +78,7 @@ Submit your presentation slides and review report: https://canvas.emory.edu/cour
 
 ### 03/06
 
-* [End-to-end Learning of Semantic Role Labeling Using Recurrent Neural Networks](http://aclweb.org/anthology/P15-1109), Zhou and Xu, ACL, 2015. - TBA
+* [End-to-end Learning of Semantic Role Labeling Using Recurrent Neural Networks](http://aclweb.org/anthology/P15-1109), Zhou and Xu, ACL, 2015. - Tianhao Liu
 * [Deep Semantic Role Labeling: What Works and What’s Next](http://aclweb.org/anthology/P17-1044), He et al., ACL, 2017. - TBA
 
 ### 03/27
