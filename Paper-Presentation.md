@@ -51,7 +51,7 @@ Submit your presentation slides and review report: https://canvas.emory.edu/cour
 ### 02/18
 
 * [Word Representations: A Simple and General Method for Semi-Supervised Learning](http://www.aclweb.org/anthology/P10-1040), Turian et al., ACL, 2010. - Siwen Zhu
-* [Conditional Random Fields: Probabilistic Models for Segmenting and Labeling Sequence Data](https://repository.upenn.edu/cgi/viewcontent.cgi?article=1162&context=cis_papers), Lafferty et al., ICML, 2001. - Xudong Ren
+* [Conditional Random Fields: Probabilistic Models for Segmenting and Labeling Sequence Data](https://repository.upenn.edu/cgi/viewcontent.cgi?article=1162&context=cis_papers), Lafferty et al., ICML, 2001. - TBA
 
 ### 02/20
 
