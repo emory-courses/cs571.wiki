@@ -20,7 +20,7 @@ Submit your presentation slides and review report: https://canvas.emory.edu/cour
 ### 01/30
 
 * [GloVe: Global Vectors for Word Representation](https://www.aclweb.org/anthology/D14-1162), Pennington et al., EMNLP, 2014. - Zelalem
-* [Efficient Non-parametric Estimation of Multiple Embeddings per Word in Vector Space](https://aclweb.org/anthology/D14-1113), Neelakantan et al., EMNLP, 2014. -TBA
+* [Efficient Non-parametric Estimation of Multiple Embeddings per Word in Vector Space](https://aclweb.org/anthology/D14-1113), Neelakantan et al., EMNLP, 2014. -Xinyi Jiang
 
 ### 01/28
 
@@ -43,7 +43,7 @@ Submit your presentation slides and review report: https://canvas.emory.edu/cour
 ### 02/13
 
 * [Linguistically Regularized LSTM for Sentiment Classification](http://www.aclweb.org/anthology/P17-1154), Qian et al., ACL, 2017. - Chen Lin
-* [A Hierarchical Neural Attention-based Text Classifier](http://aclweb.org/anthology/D18-1094), Sinha et al., EMNLP, 2018. -Xinyi Jiang
+* [A Hierarchical Neural Attention-based Text Classifier](http://aclweb.org/anthology/D18-1094), Sinha et al., EMNLP, 2018. -TBA
 
 
 ## Sequence Tagging
