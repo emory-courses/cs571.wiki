@@ -15,8 +15,9 @@ The [Penn Treebank III](https://catalog.ldc.upenn.edu/LDC99T42): Wall Street Jou
 * EvaluationL sections 22-24.
 
 | Model | ALL | OOV | DNN |
-|---|:-:|:-:|:-:|
-| Akbik et al. (2018)      | **97.85** (±0.01) |   -       | O |
+|---|---|:-:|:-:|
+| Bonnet et al. (2018)     | **97.96**         |   -       | O |
+| Akbik et al. (2018)      | 97.85 (±0.01)     |   -       | O |
 | Ling et al. (2015)       | 97.78             |   -       | O |
 | Choi (2016)              | 97.64             | 92.03     |   |
 | Ma & Hovy (2016)         | 97.55             | **93.16** | O |
@@ -29,6 +30,7 @@ The [Penn Treebank III](https://catalog.ldc.upenn.edu/LDC99T42): Wall Street Jou
 | Manning (2011)           | 97.32             | 90.79     |   |
 | Santos & Zadrozny (2014) | 97.32             | 89.86     | O |
 
+* [Morphosyntactic Tagging with a Meta-BiLSTM Model over Context Sensitive Token Encodings](http://www.aclweb.org/anthology/P18-1246), Bonnet et al., ACL, 2018.
 * [Contextual String Embeddings for Sequence Labeling](http://aclweb.org/anthology/C18-1139), Akbik et al., COLING, 2018.
 * [End-to-end Sequence Labeling via Bi-directional LSTM-CNNs-CRF](http://www.aclweb.org/anthology/P16-1101), Ma & Hovy, ACL, 2016.
 * [Dynamic Feature Induction: The Last Gist to the State-of-the-Art](https://www.aclweb.org/anthology/N16-1031), Choi, NAACL, 2016.
