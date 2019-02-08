@@ -14,6 +14,8 @@ The [Penn Treebank III](https://catalog.ldc.upenn.edu/LDC99T42): Wall Street Jou
 * Development: sections 19-21.
 * EvaluationL sections 22-24.
 
+### Neural Models
+
 | Model | ALL | OOV | DNN |
 |---|---|:-:|:-:|
 | Bonnet et al. (2018)     | **97.96**         |   -       | O |
@@ -26,7 +28,7 @@ The [Penn Treebank III](https://catalog.ldc.upenn.edu/LDC99T42): Wall Street Jou
 | Spoustová et al. (2009)  | 97.44             | 89.92     |   |
 | Moore (2015)             | 97.36             | 91.09     |   |
 | Sun (2014)               | 97.36             |   -       |   |
-| Shen et. al. (2014)      | 97.33             | 89.61     |   |
+| Shen et. al. (2007)      | 97.33             | 89.61     |   |
 | Manning (2011)           | 97.32             | 90.79     |   |
 | Santos & Zadrozny (2014) | 97.32             | 89.86     | O |
 
@@ -43,6 +45,18 @@ The [Penn Treebank III](https://catalog.ldc.upenn.edu/LDC99T42): Wall Street Jou
 * [Semisupervised condensed nearest neighbor for part-of-speech tagging](http://www.aclweb.org/anthology/P11-2009), Søgaard, ACL, 2011.
 * [Semi-supervised Training for the Averaged Perceptron POS Tagger](http://www.aclweb.org/anthology/E09-1087), Spoustová et al., EACL, 2009.
 * [Guided Learning for Bidirectional Sequence Classification](http://www.aclweb.org/anthology/P07-1096), Shen et al., ACL, 2007.
+
+### Non-Neural Models
+
+| Model | ALL | OOV | DNN |
+|---|---|:-:|:-:|
+| Choi (2016)              | 97.64             | 92.03     |   |
+| Søgaard (2011)           | 97.50             |   -       |   |
+| Spoustová et al. (2009)  | 97.44             | 89.92     |   |
+| Moore (2015)             | 97.36             | 91.09     |   |
+| Sun (2014)               | 97.36             |   -       |   |
+| Shen et. al. (2007)      | 97.33             | 89.61     |   |
+| Manning (2011)           | 97.32             | 90.79     |   |
 
 
 
