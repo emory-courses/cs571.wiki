@@ -16,49 +16,45 @@ The [Penn Treebank III](https://catalog.ldc.upenn.edu/LDC99T42): Wall Street Jou
 
 ### Neural Models
 
-| Model | ALL | OOV | DNN |
+| Model | ALL | OOV |
 |---|---|:-:|:-:|
-| Bonnet et al. (2018)     | **97.96**         |   -       | O |
-| Akbik et al. (2018)      | 97.85 (±0.01)     |   -       | O |
-| Ling et al. (2015)       | 97.78             |   -       | O |
-| Choi (2016)              | 97.64             | 92.03     |   |
-| Ma & Hovy (2016)         | 97.55             | **93.16** | O |
-| Tsuboi (2014)            | 97.51             | 91.64     | O |
-| Søgaard (2011)           | 97.50             |   -       |   |
-| Spoustová et al. (2009)  | 97.44             | 89.92     |   |
-| Moore (2015)             | 97.36             | 91.09     |   |
-| Sun (2014)               | 97.36             |   -       |   |
-| Shen et. al. (2007)      | 97.33             | 89.61     |   |
-| Manning (2011)           | 97.32             | 90.79     |   |
-| Santos & Zadrozny (2014) | 97.32             | 89.86     | O |
+| Bonnet et al. (2018)     | **97.96**           |     -     |
+| Akbik et al. (2018)      |   97.85 (±0.01)     |     -     |
+| Ling et al. (2015)       |   97.78             |     -     |
+| Yasunaga et al. (2018)   |   97.58             |     -     |
+| Ma & Hovy (2016)         |   97.55             | **93.16** |
+| Tsuboi (2014)            |   97.51             |   91.64   |
+| Andor et al. (2016)      |   97.45             |     -     |
+| Santos & Zadrozny (2014) |   97.32             |   89.86   |
 
-* [Morphosyntactic Tagging with a Meta-BiLSTM Model over Context Sensitive Token Encodings](http://www.aclweb.org/anthology/P18-1246), Bonnet et al., ACL, 2018.
 * [Contextual String Embeddings for Sequence Labeling](http://aclweb.org/anthology/C18-1139), Akbik et al., COLING, 2018.
+* [Morphosyntactic Tagging with a Meta-BiLSTM Model over Context Sensitive Token Encodings](http://www.aclweb.org/anthology/P18-1246), Bonnet et al., ACL, 2018.
+* [Robust Multilingual Part-of-Speech Tagging via Adversarial Training](http://aclweb.org/anthology/N18-1089), Yasunaga et al., NAACL, 2018.
 * [End-to-end Sequence Labeling via Bi-directional LSTM-CNNs-CRF](http://www.aclweb.org/anthology/P16-1101), Ma & Hovy, ACL, 2016.
-* [Dynamic Feature Induction: The Last Gist to the State-of-the-Art](https://www.aclweb.org/anthology/N16-1031), Choi, NAACL, 2016.
+* [Globally Normalized Transition-Based Neural Networks](http://www.aclweb.org/anthology/P16-1231), Andor et al., ACL, 2016.
 * [Finding Function in Form: Compositional Character Models for Open Vocabulary Word Representation](https://aclweb.org/anthology/D15-1176), Ling et al., EMNLP, 2015.
-* [An Improved Tag Dictionary for Faster Part-of-Speech Tagging](http://aclweb.org/anthology/D15-1151), Moore, EMNLP, 2015.
 * [Neural Networks Leverage Corpus-wide Information for Part-of-speech Tagging](http://aclweb.org/anthology/D14-1101), Tsuboi, EMNLP, 2014.
-* [Structure Regularization for Structured Prediction](http://papers.nips.cc/paper/5563-structure-regularization-for-structured-prediction.pdf), Sun, NIPS, 2014.
 * [Learning Character-level Representations for Part-of-Speech Tagging](http://proceedings.mlr.press/v32/santos14.pdf), Santos & Zadrozny, ICML, 2014.
-* [Part-of-Speech Tagging from 97% to 100%: Is It Time for Some Linguistics?](http://nlp.stanford.edu/pubs/CICLing2011-manning-tagging.pdf), Manning, CICLing, 2011.
-* [Semisupervised condensed nearest neighbor for part-of-speech tagging](http://www.aclweb.org/anthology/P11-2009), Søgaard, ACL, 2011.
-* [Semi-supervised Training for the Averaged Perceptron POS Tagger](http://www.aclweb.org/anthology/E09-1087), Spoustová et al., EACL, 2009.
-* [Guided Learning for Bidirectional Sequence Classification](http://www.aclweb.org/anthology/P07-1096), Shen et al., ACL, 2007.
 
 ### Non-Neural Models
 
 | Model | ALL | OOV | DNN |
 |---|---|:-:|:-:|
-| Choi (2016)              | 97.64             | 92.03     |   |
-| Søgaard (2011)           | 97.50             |   -       |   |
-| Spoustová et al. (2009)  | 97.44             | 89.92     |   |
-| Moore (2015)             | 97.36             | 91.09     |   |
-| Sun (2014)               | 97.36             |   -       |   |
-| Shen et. al. (2007)      | 97.33             | 89.61     |   |
-| Manning (2011)           | 97.32             | 90.79     |   |
+| Choi (2016)              | **97.64** | **92.03** | 
+| Søgaard (2011)           |   97.50   |     -     |
+| Spoustová et al. (2009)  |   97.44   |   89.92   |
+| Moore (2015)             |   97.36   |   91.09   |
+| Sun (2014)               |   97.36   |     -     |
+| Shen et. al. (2007)      |   97.33   |   89.61   |
+| Manning (2011)           |   97.32   |   90.79   |
 
-
+* [Dynamic Feature Induction: The Last Gist to the State-of-the-Art](https://www.aclweb.org/anthology/N16-1031), Choi, NAACL, 2016.
+* [An Improved Tag Dictionary for Faster Part-of-Speech Tagging](http://aclweb.org/anthology/D15-1151), Moore, EMNLP, 2015.
+* [Structure Regularization for Structured Prediction](http://papers.nips.cc/paper/5563-structure-regularization-for-structured-prediction.pdf), Sun, NIPS, 2014.
+* [Part-of-Speech Tagging from 97% to 100%: Is It Time for Some Linguistics?](http://nlp.stanford.edu/pubs/CICLing2011-manning-tagging.pdf), Manning, CICLing, 2011.
+* [Semisupervised condensed nearest neighbor for part-of-speech tagging](http://www.aclweb.org/anthology/P11-2009), Søgaard, ACL, 2011.
+* [Semi-supervised Training for the Averaged Perceptron POS Tagger](http://www.aclweb.org/anthology/E09-1087), Spoustová et al., EACL, 2009.
+* [Guided Learning for Bidirectional Sequence Classification](http://www.aclweb.org/anthology/P07-1096), Shen et al., ACL, 2007.
 
 ## Named Entity Recognition
 
