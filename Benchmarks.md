@@ -17,7 +17,7 @@ The [Penn Treebank III](https://catalog.ldc.upenn.edu/LDC99T42): Wall Street Jou
 ### Neural Models
 
 | Model | ALL | OOV |
-|---|---|:-:|:-:|
+|---|---|:-:|
 | Bonnet et al. (2018)     | **97.96**           |     -     |
 | Akbik et al. (2018)      |   97.85 (±0.01)     |     -     |
 | Ling et al. (2015)       |   97.78             |     -     |
