@@ -1,7 +1,5 @@
 # Spring 2019
 
-Submit your presentation slides and review report: https://canvas.emory.edu/courses/54027/assignments/196958
-
 ## Language Modeling
 
 ### 01/23
