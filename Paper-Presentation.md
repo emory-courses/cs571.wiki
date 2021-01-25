@@ -24,7 +24,7 @@
 ## 2/15
 
 * [Be More with Less: Hypergraph Attention Networks for Inductive Text Classification](https://www.aclweb.org/anthology/2020.emnlp-main.399), Ding et al., EMNLP, 2020 - TBA
-* [Learning Variational Word Masks to Improve the Interpretability of Neural Text Classifiers](https://www.aclweb.org/anthology/2020.emnlp-main.347/), Chen and Ji, EMNLP 2020 - TBA
+* [Learning Variational Word Masks to Improve the Interpretability of Neural Text Classifiers](https://www.aclweb.org/anthology/2020.emnlp-main.347/), Chen and Ji, EMNLP 2020 - Felix
 
 ## 2/22
 
@@ -45,7 +45,7 @@
 
 ## 3/8
 
-* [Straight to the Tree: Constituency Parsing with Neural Syntactic Distance](http://aclweb.org/anthology/P18-1108), Shen et al., 2018 - TBA
+* [Straight to the Tree: Constituency Parsing with Neural Syntactic Distance](http://aclweb.org/anthology/P18-1108), Shen et al., 2018 - Felix
 
 ## 3/10
 
@@ -67,7 +67,7 @@
 
 ## 3/31
 
-* [Improving Coreference Resolution by Learning Entity-Level Distributed Representations](http://www.aclweb.org/anthology/P16-1061), Clark and Manning, ACL, 2016 - TBA
+* [Improving Coreference Resolution by Learning Entity-Level Distributed Representations](http://www.aclweb.org/anthology/P16-1061), Clark and Manning, ACL, 2016 - Felix
 
 ### 4/5
 
