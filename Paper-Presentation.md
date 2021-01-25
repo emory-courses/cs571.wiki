@@ -65,4 +65,16 @@
 * [Broad-Coverage Semantic Parsing as Transduction](https://www.aclweb.org/anthology/D19-1392/), Zhang et al., 2019 - TBA
 * [Rewarding Smatch: Transition-Based AMR Parsing with Reinforcement Learning](https://www.aclweb.org/anthology/P19-1451/), Naseem et al., ACL 2019 - TBA
 
+## 3/31
+
+* [Improving Coreference Resolution by Learning Entity-Level Distributed Representations](http://www.aclweb.org/anthology/P16-1061), Clark and Manning, ACL, 2016
+
+### 4/5
+
+* [End-to-end Neural Coreference Resolution](https://www.aclweb.org/anthology/D17-1018), Lee et al., EMNLP, 2017
+
+## 4/7
+
+* [CorefQA: Coreference Resolution as Query-based Span Prediction](https://www.aclweb.org/anthology/2020.acl-main.622/), Wu et al., ACL, 2020
+* [Variation in Coreference Strategies across Genres and Production Media](https://www.aclweb.org/anthology/2020.coling-main.508/), Aktaş and Stede, COLING 2020
 
