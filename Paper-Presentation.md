@@ -81,7 +81,7 @@
 ## 4/19
 
 * [Teaching Machines to Read and Comprehend](https://papers.nips.cc/paper/5945-teaching-machines-to-read-and-comprehend), Hermann et al., NIPS, 2015 - Mack Hutsell
-* [The Goldilocks Principle: Reading Children's Books with Explicit Memory Representations](https://arxiv.org/abs/1511.02301), Hill et al., ICLR, 2016 - TBA
+* [The Goldilocks Principle: Reading Children's Books with Explicit Memory Representations](https://arxiv.org/abs/1511.02301), Hill et al., ICLR, 2016 - D. Huryn
 
 ## 4/21
 
