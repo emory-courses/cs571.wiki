@@ -54,7 +54,7 @@
 
 ## 3/22
 
-* [Semantic Role Labeling Via Integer Linear Programming Inference](https://www.aclweb.org/anthology/C04-1197/), Punyakanok et al., COLING, 2004 - TBA
+* [Semantic Role Labeling Via Integer Linear Programming Inference](https://www.aclweb.org/anthology/C04-1197/), Punyakanok et al., COLING, 2004 - Mack Hutsell
 
 ## 3/24
 
