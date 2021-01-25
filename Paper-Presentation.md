@@ -28,7 +28,7 @@
 
 ## 2/22
 
-* [Word Representations: A Simple and General Method for Semi-Supervised Learning](http://www.aclweb.org/anthology/P10-1040), Turian et al., ACL, 2010 - TBA
+* [Word Representations: A Simple and General Method for Semi-Supervised Learning](http://www.aclweb.org/anthology/P10-1040), Turian et al., ACL, 2010 - wendy
 
 ## 2/24
 
