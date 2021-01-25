@@ -78,3 +78,12 @@
 * [CorefQA: Coreference Resolution as Query-based Span Prediction](https://www.aclweb.org/anthology/2020.acl-main.622/), Wu et al., ACL, 2020 - TBA
 * [Variation in Coreference Strategies across Genres and Production Media](https://www.aclweb.org/anthology/2020.coling-main.508/), Aktaş and Stede, COLING 2020 - TBA
 
+## 4/19
+
+* [Teaching Machines to Read and Comprehend](https://papers.nips.cc/paper/5945-teaching-machines-to-read-and-comprehend), Hermann et al., NIPS, 2015 - TBA
+* [The Goldilocks Principle: Reading Children's Books with Explicit Memory Representations](https://arxiv.org/abs/1511.02301), Hill et al., ICLR, 2016 - TBA
+
+## 4/21
+
+* [CoQA: A Conversational Question Answering Challenge](https://www.aclweb.org/anthology/Q19-1016/), Reddy et al., TACL, 2019 - TBA
+* [Natural Questions: A Benchmark for Question Answering Research](https://www.aclweb.org/anthology/Q19-1026/), Kwiatkowski et al., TACL, 2019 - TBA
