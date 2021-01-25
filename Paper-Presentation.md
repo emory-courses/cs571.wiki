@@ -49,7 +49,7 @@
 
 ## 3/10
 
-* [Stack-Pointer Networks for Dependency Parsing](https://www.aclweb.org/anthology/P18-1130/), Ma et al., ACL, 2018 - TBA
+* [Stack-Pointer Networks for Dependency Parsing](https://www.aclweb.org/anthology/P18-1130/), Ma et al., ACL, 2018 - D. Huryn
 * [Fast and Accurate Neural CRF Constituency Parsing](https://www.ijcai.org/Proceedings/2020/560/), Zhang et al., IJCAI, 2020 - TBA
 
 ## 3/22
