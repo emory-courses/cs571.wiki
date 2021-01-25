@@ -63,7 +63,7 @@
 ## 3/29
 
 * [Broad-Coverage Semantic Parsing as Transduction](https://www.aclweb.org/anthology/D19-1392/), Zhang et al., 2019 - TBA
-* [Rewarding Smatch: Transition-Based AMR Parsing with Reinforcement Learning](https://www.aclweb.org/anthology/P19-1451/), Naseem et al., ACL 2019 - TBA
+* [Rewarding Smatch: Transition-Based AMR Parsing with Reinforcement Learning](https://www.aclweb.org/anthology/P19-1451/), Naseem et al., ACL 2019 - wendy
 
 ## 3/31
 
