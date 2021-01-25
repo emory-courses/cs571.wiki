@@ -67,14 +67,14 @@
 
 ## 3/31
 
-* [Improving Coreference Resolution by Learning Entity-Level Distributed Representations](http://www.aclweb.org/anthology/P16-1061), Clark and Manning, ACL, 2016
+* [Improving Coreference Resolution by Learning Entity-Level Distributed Representations](http://www.aclweb.org/anthology/P16-1061), Clark and Manning, ACL, 2016 - TBA
 
 ### 4/5
 
-* [End-to-end Neural Coreference Resolution](https://www.aclweb.org/anthology/D17-1018), Lee et al., EMNLP, 2017
+* [End-to-end Neural Coreference Resolution](https://www.aclweb.org/anthology/D17-1018), Lee et al., EMNLP, 2017 - TBA
 
 ## 4/7
 
-* [CorefQA: Coreference Resolution as Query-based Span Prediction](https://www.aclweb.org/anthology/2020.acl-main.622/), Wu et al., ACL, 2020
-* [Variation in Coreference Strategies across Genres and Production Media](https://www.aclweb.org/anthology/2020.coling-main.508/), Aktaş and Stede, COLING 2020
+* [CorefQA: Coreference Resolution as Query-based Span Prediction](https://www.aclweb.org/anthology/2020.acl-main.622/), Wu et al., ACL, 2020 - TBA
+* [Variation in Coreference Strategies across Genres and Production Media](https://www.aclweb.org/anthology/2020.coling-main.508/), Aktaş and Stede, COLING 2020 - TBA
 
