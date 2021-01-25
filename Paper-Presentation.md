@@ -19,7 +19,7 @@
 
 ## 2/10
 
-* [Hierarchical Attention Networks for Document Classification](http://www.aclweb.org/anthology/N16-1174), Yang et al., NAACL, 2016 - TBA
+* [Hierarchical Attention Networks for Document Classification](http://www.aclweb.org/anthology/N16-1174), Yang et al., NAACL, 2016 - D. Huryn
 
 ## 2/15
 
@@ -32,7 +32,7 @@
 
 ## 2/24
 
-* [Neural Architectures for Named Entity Recognition](https://www.aclweb.org/anthology/N16-1030), Lample et al., NAACL, 2016 - TBA
+* [Neural Architectures for Named Entity Recognition](https://www.aclweb.org/anthology/N16-1030), Lample et al., NAACL, 2016 - D. Huryn
 
 ## 3/1
 
