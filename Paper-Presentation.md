@@ -15,7 +15,7 @@
 
 ## 2/8
 
-* [Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](http://aclweb.org/anthology/D13-1170), Socher et al., EMNLP, 2013 - TBA
+* [Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](http://aclweb.org/anthology/D13-1170), Socher et al., EMNLP, 2013 - Mack Hutsell
 
 ## 2/10
 
