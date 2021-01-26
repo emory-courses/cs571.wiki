@@ -37,7 +37,7 @@
 ## 3/1
 
 * [Morphosyntactic Tagging with a Meta-BiLSTM Model over Context Sensitive Token Encodings](https://www.aclweb.org/anthology/P18-1246/), Bohnet et al., ACL, 2018 - TBA
-* [LUKE: Deep Contextualized Entity Representations with Entity-Aware Self-Attention](https://www.aclweb.org/anthology/2020.emnlp-main.523), Yamada et al., EMNLP 2020 - TBA
+* [LUKE: Deep Contextualized Entity Representations with Entity-Aware Self-Attention](https://www.aclweb.org/anthology/2020.emnlp-main.523), Yamada et al., EMNLP 2020 - Mack Hutsell
 
 ## 3/3
 
