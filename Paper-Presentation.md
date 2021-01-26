@@ -76,7 +76,7 @@
 ## 4/7
 
 * [CorefQA: Coreference Resolution as Query-based Span Prediction](https://www.aclweb.org/anthology/2020.acl-main.622/), Wu et al., ACL, 2020 - TBA
-* [Variation in Coreference Strategies across Genres and Production Media](https://www.aclweb.org/anthology/2020.coling-main.508/), Aktaş and Stede, COLING 2020 - TBA
+* [Variation in Coreference Strategies across Genres and Production Media](https://www.aclweb.org/anthology/2020.coling-main.508/), Aktaş and Stede, COLING 2020 - Felix
 
 ## 4/19
 
