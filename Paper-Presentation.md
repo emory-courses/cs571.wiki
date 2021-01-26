@@ -23,7 +23,7 @@
 
 ## 2/15
 
-* [Be More with Less: Hypergraph Attention Networks for Inductive Text Classification](https://www.aclweb.org/anthology/2020.emnlp-main.399), Ding et al., EMNLP, 2020 - TBA
+* [Be More with Less: Hypergraph Attention Networks for Inductive Text Classification](https://www.aclweb.org/anthology/2020.emnlp-main.399), Ding et al., EMNLP, 2020 - wendy
 * [Learning Variational Word Masks to Improve the Interpretability of Neural Text Classifiers](https://www.aclweb.org/anthology/2020.emnlp-main.347/), Chen and Ji, EMNLP 2020 - Felix
 
 ## 2/22
@@ -50,7 +50,7 @@
 ## 3/10
 
 * [Stack-Pointer Networks for Dependency Parsing](https://www.aclweb.org/anthology/P18-1130/), Ma et al., ACL, 2018 - D. Huryn
-* [Fast and Accurate Neural CRF Constituency Parsing](https://www.ijcai.org/Proceedings/2020/560/), Zhang et al., IJCAI, 2020 - TBA
+* [Fast and Accurate Neural CRF Constituency Parsing](https://www.ijcai.org/Proceedings/2020/560/), Zhang et al., IJCAI, 2020 - wendy
 
 ## 3/22
 
