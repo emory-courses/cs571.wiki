@@ -71,7 +71,7 @@
 
 ### 4/5
 
-* [End-to-end Neural Coreference Resolution](https://www.aclweb.org/anthology/D17-1018), Lee et al., EMNLP, 2017 - TBA
+* [End-to-end Neural Coreference Resolution](https://www.aclweb.org/anthology/D17-1018), Lee et al., EMNLP, 2017 - D. Huryn
 
 ## 4/7
 
