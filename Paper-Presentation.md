@@ -11,7 +11,7 @@
 ## 2/3
 
 * [XLNet: Generalized Autoregressive Pretraining for Language Understanding](https://papers.nips.cc/paper/2019/hash/dc6a7e655d7e5840e66733e9ee67cc69-Abstract.html), Yang eg al., NIPS, 2019 - TBA
-* [ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators](https://openreview.net/forum?id=r1xMH1BtvB), Clark et al., ICLR 2020 - Yao
+* [ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators](https://openreview.net/forum?id=r1xMH1BtvB), Clark et al., ICLR 2020 - TBA
 
 ## 2/8
 
@@ -58,7 +58,7 @@
 
 ## 3/24
 
-* [A Discriminative Graph-Based Parser for the Abstract Meaning Representation](http://www.aclweb.org/anthology/P14-1134), Flanigan et al., ACL, 2014 - TBA
+* [A Discriminative Graph-Based Parser for the Abstract Meaning Representation](http://www.aclweb.org/anthology/P14-1134), Flanigan et al., ACL, 2014 - Yao
 
 ## 3/29
 
