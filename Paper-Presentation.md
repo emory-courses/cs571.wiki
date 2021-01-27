@@ -10,7 +10,7 @@
 
 ## 2/3
 
-* [XLNet: Generalized Autoregressive Pretraining for Language Understanding](https://papers.nips.cc/paper/2019/hash/dc6a7e655d7e5840e66733e9ee67cc69-Abstract.html), Yang eg al., NIPS, 2019 - TBA
+* [XLNet: Generalized Autoregressive Pretraining for Language Understanding](https://papers.nips.cc/paper/2019/hash/dc6a7e655d7e5840e66733e9ee67cc69-Abstract.html), Yang eg al., NIPS, 2019 - Derek
 * [ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators](https://openreview.net/forum?id=r1xMH1BtvB), Clark et al., ICLR 2020 - TBA
 
 ## 2/8
@@ -36,12 +36,12 @@
 
 ## 3/1
 
-* [Morphosyntactic Tagging with a Meta-BiLSTM Model over Context Sensitive Token Encodings](https://www.aclweb.org/anthology/P18-1246/), Bohnet et al., ACL, 2018 - TBA
+* [Morphosyntactic Tagging with a Meta-BiLSTM Model over Context Sensitive Token Encodings](https://www.aclweb.org/anthology/P18-1246/), Bohnet et al., ACL, 2018 - Derek
 * [LUKE: Deep Contextualized Entity Representations with Entity-Aware Self-Attention](https://www.aclweb.org/anthology/2020.emnlp-main.523), Yamada et al., EMNLP 2020 - Mack Hutsell
 
 ## 3/3
 
-* [Coarse-to-Fine n-Best Parsing and MaxEnt Discriminative Reranking](https://www.aclweb.org/anthology/P05-1022/), Charniak and Johnson, ACL, 2005 - TBA
+* [Coarse-to-Fine n-Best Parsing and MaxEnt Discriminative Reranking](https://www.aclweb.org/anthology/P05-1022/), Charniak and Johnson, ACL, 2005 - Derek
 
 ## 3/8
 
@@ -63,7 +63,7 @@
 ## 3/29
 
 * [Broad-Coverage Semantic Parsing as Transduction](https://www.aclweb.org/anthology/D19-1392/), Zhang et al., 2019 - Wendy
-* [Rewarding Smatch: Transition-Based AMR Parsing with Reinforcement Learning](https://www.aclweb.org/anthology/P19-1451/), Naseem et al., ACL 2019 - TBA
+* [Rewarding Smatch: Transition-Based AMR Parsing with Reinforcement Learning](https://www.aclweb.org/anthology/P19-1451/), Naseem et al., ACL 2019 - Derek
 
 ## 3/31
 
