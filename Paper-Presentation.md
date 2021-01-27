@@ -6,12 +6,12 @@
 
 ## 2/1
 
-* [GloVe: Global Vectors for Word Representation](https://www.aclweb.org/anthology/D14-1162), Pennington et al., EMNLP, 2014 - TBA
+* [GloVe: Global Vectors for Word Representation](https://www.aclweb.org/anthology/D14-1162), Pennington et al., EMNLP, 2014 - Yao
 
 ## 2/3
 
 * [XLNet: Generalized Autoregressive Pretraining for Language Understanding](https://papers.nips.cc/paper/2019/hash/dc6a7e655d7e5840e66733e9ee67cc69-Abstract.html), Yang eg al., NIPS, 2019 - TBA
-* [ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators](https://openreview.net/forum?id=r1xMH1BtvB), Clark et al., ICLR 2020 - TBA
+* [ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators](https://openreview.net/forum?id=r1xMH1BtvB), Clark et al., ICLR 2020 - Yao
 
 ## 2/8
 
@@ -86,4 +86,4 @@
 ## 4/21
 
 * [CoQA: A Conversational Question Answering Challenge](https://www.aclweb.org/anthology/Q19-1016/), Reddy et al., TACL, 2019 - TBA
-* [Natural Questions: A Benchmark for Question Answering Research](https://www.aclweb.org/anthology/Q19-1026/), Kwiatkowski et al., TACL, 2019 - TBA
+* [Natural Questions: A Benchmark for Question Answering Research](https://www.aclweb.org/anthology/Q19-1026/), Kwiatkowski et al., TACL, 2019 - Yao
