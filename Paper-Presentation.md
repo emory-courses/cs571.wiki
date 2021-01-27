@@ -32,7 +32,7 @@
 
 ## 2/24
 
-* [Neural Architectures for Named Entity Recognition](https://www.aclweb.org/anthology/N16-1030), Lample et al., NAACL, 2016 - TBA
+* [Neural Architectures for Named Entity Recognition](https://www.aclweb.org/anthology/N16-1030), Lample et al., NAACL, 2016 - Yao
 
 ## 3/1
 
